@@ -1,0 +1,38 @@
+https://www.linuxtrainingacademy.com/tmux-tutorial/#:~:text=If%20you%20want%20to%20give,%E2%80%9Cbackups%E2%80%9D%20is%20for%20backups.
+
+Split Vertically pane:
+Ctrl-b %
+
+Split Horizontally pane:
+Ctrl-b "
+
+Move between pane:
+Ctrl-b Left, Right, Up, Down 
+
+New Window:
+Ctrl-b c
+
+List Windows:
+Ctrl-b w
+
+Exit session:
+Ctrl-b d
+
+list sessions:
+tmux ls
+
+attach to session:
+tmux attach -t mysession
+
+new session:
+tmux new -s mysession
+
+
+allow mouse clicks:
+Ctrl-b :set -g mouse
+
+kill window:
+Ctrl-b &
+
+kill pane:
+Ctrl-b x

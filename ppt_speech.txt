@@ -1,0 +1,45 @@
+Good afternoon all
+My teammates and I would be presenting the V-Way Cache and the evicted address filter. 
+Each of these techniques address thrashing and cache pollution in higher level caches.
+=================================================================
+As we know, Caches are a important part of the CPU microarchitecture
+While primary L1 caches often experience the direct locality of the CPU accesses and their constrained to match the CPU speed
+Secondary caches only ever get a filtered version of this locality and therefore their management becomes important
+Popular cache organizations are set associative providing lower tag comparison overhead but are bound by the local set replacement
+A fully associative cache provide best victim elimination by global replacement but are not used due to the tag comparison overhead
+
+To get the best of both worlds we present a cache structure called the V-way cache that breaks the one to one mapping of the tags and data
+
+=================================================================
+Conventional caches assume a uniform set demand; as shown here the working set consists of 4 unique cache lines, which uniformly get mapped to 2 unique sets each
+
+=================================================================However real programs have a skewed demand
+As shown in the example
+cache lines A, B, C all map to SETA while cache line X maps to SETB
+Lets day A and B are accessed followed by X 
+In a typical looping pattern we would find the next access to C followed by A followed by B causing significant thrashing in SETA while SETB has extra space that is dormant
+
+=================================================================
+The Vway cache aims for dynamic resource partition by using double the number of tag stores, the operation is similar in case of uniform acccess demand
+================================================================
+In the case of non - uniform accesses across sets, the V-way cache would allow SETA to use the dormant space in SETB and eliminate all conflict misses due to the skewed demand. Let's see how this is done
+=================================================================
+The structure of the Vway cache is as shown, in addition to having double the number of tag stores, we also have two new metadatas called the forward pointer or the FPTR that tells where the data block for that tag is, and a reverse pointer or RPTR that tells where the tag for that data block is.
+These are needed as the one to one mapping of tags to data is no longer present
+On a cache access we mathc the tags as before, on a hit we get the tag and the fptr and use that fptr to get the data
+the cache also maintains LRU counters for reasons I will explain
+=================================================================
+On a miss 2 cases are possible, either all tags in the missed set are valid or not
+if all are valid, then local LRU replacement is used
+however if some are invalid, the V way cache behaves differently
+=================================================================In this case, A global replacement policy finds the least reused data block globally, this is called the data victim
+the RPTR of which points to a tag called the tag victim that is invalidated and that set loses associativity
+The invalid tag in the present set is validated as though gaining associativity
+The FPTR of the newly validated tag is updated to point to the victim data block and rptr is mapped to the new tag store created
+
+Increasing the number of extra tag stores increases the chances of finding a global victim
+================================================================
+The global replacement policy which i treated as a black box before is explained here
+To find the global victim,saturating 2 bit reuse counters and are maintained for each data block, on every access counter for the data store increases
+ on a miss a ptr tests-and-decrements each of them till a victim with counter 0 is found
+=================================================================

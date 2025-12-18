@@ -1,0 +1,19 @@
+    m_cache.resize(m_cache_num_sets);
+    for (int i = 0; i < m_cache_num_sets; i++) {
+        m_cache[i].resize(m_cache_assoc);
+        for (int j = 0; j < m_cache_assoc; j++) {
+            m_cache[i][j] = NULL;
+	
+	//Cache as 2D array -> with every row an array of pointers intialized to NULL
+	
+	Bitselect??
+	
+	m5::hash_map<Address, int>::const_iterator it = m_tag_index.find(tag);
+	uses a global hash map to maintain which way in set, the tag is mapped to. 
+	For allocation : find vector in 2D vector , find null entry and update it. 
+	
+	
+	
+	
+	Insert right after the head
+	

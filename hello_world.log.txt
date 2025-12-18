@@ -1,0 +1,2919 @@
+Miss!!
+Memory Access at address: 94900536615736, tag:2965641769241, setIndex:25
+Way-3: tag=0, counter=2 :: Way-2: tag=0, counter=1 :: Way-1: tag=0, counter=0 :: Way-0: tag=2965641769241, counter=3 :: 
+
+
+Memory Access at address: 94900536615740, tag:2965641769241, setIndex:25
+Way-3: tag=0, counter=2 :: Way-2: tag=0, counter=1 :: Way-1: tag=0, counter=0 :: Way-0: tag=2965641769241, counter=3 :: 
+
+
+Memory Access at address: 94900536615712, tag:2965641769241, setIndex:25
+Way-3: tag=0, counter=2 :: Way-2: tag=0, counter=1 :: Way-1: tag=0, counter=0 :: Way-0: tag=2965641769241, counter=3 :: 
+
+
+Miss!!
+Memory Access at address: 139748197810976, tag:4367131181593, setIndex:25
+Way-3: tag=0, counter=1 :: Way-2: tag=0, counter=0 :: Way-1: tag=4367131181593, counter=3 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748197810992, tag:4367131181593, setIndex:25
+Way-3: tag=0, counter=1 :: Way-2: tag=0, counter=0 :: Way-1: tag=4367131181593, counter=3 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748197810984, tag:4367131181593, setIndex:25
+Way-3: tag=0, counter=1 :: Way-2: tag=0, counter=0 :: Way-1: tag=4367131181593, counter=3 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 94900536615712, tag:2965641769241, setIndex:25
+Way-3: tag=0, counter=1 :: Way-2: tag=0, counter=0 :: Way-1: tag=4367131181593, counter=2 :: Way-0: tag=2965641769241, counter=3 :: 
+
+
+Memory Access at address: 94900536615712, tag:2965641769241, setIndex:25
+Way-3: tag=0, counter=1 :: Way-2: tag=0, counter=0 :: Way-1: tag=4367131181593, counter=2 :: Way-0: tag=2965641769241, counter=3 :: 
+
+
+Memory Access at address: 94900536615712, tag:2965641769241, setIndex:25
+Way-3: tag=0, counter=1 :: Way-2: tag=0, counter=0 :: Way-1: tag=4367131181593, counter=2 :: Way-0: tag=2965641769241, counter=3 :: 
+
+
+Memory Access at address: 94900536615712, tag:2965641769241, setIndex:25
+Way-3: tag=0, counter=1 :: Way-2: tag=0, counter=0 :: Way-1: tag=4367131181593, counter=2 :: Way-0: tag=2965641769241, counter=3 :: 
+
+
+Memory Access at address: 139748197810984, tag:4367131181593, setIndex:25
+Way-3: tag=0, counter=1 :: Way-2: tag=0, counter=0 :: Way-1: tag=4367131181593, counter=3 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748197810984, tag:4367131181593, setIndex:25
+Way-3: tag=0, counter=1 :: Way-2: tag=0, counter=0 :: Way-1: tag=4367131181593, counter=3 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 94900536615712, tag:2965641769241, setIndex:25
+Way-3: tag=0, counter=1 :: Way-2: tag=0, counter=0 :: Way-1: tag=4367131181593, counter=2 :: Way-0: tag=2965641769241, counter=3 :: 
+
+
+Memory Access at address: 94900536615712, tag:2965641769241, setIndex:25
+Way-3: tag=0, counter=1 :: Way-2: tag=0, counter=0 :: Way-1: tag=4367131181593, counter=2 :: Way-0: tag=2965641769241, counter=3 :: 
+
+
+Memory Access at address: 94900536615712, tag:2965641769241, setIndex:25
+Way-3: tag=0, counter=1 :: Way-2: tag=0, counter=0 :: Way-1: tag=4367131181593, counter=2 :: Way-0: tag=2965641769241, counter=3 :: 
+
+
+Memory Access at address: 94900536615712, tag:2965641769241, setIndex:25
+Way-3: tag=0, counter=1 :: Way-2: tag=0, counter=0 :: Way-1: tag=4367131181593, counter=2 :: Way-0: tag=2965641769241, counter=3 :: 
+
+
+Memory Access at address: 139748197810984, tag:4367131181593, setIndex:25
+Way-3: tag=0, counter=1 :: Way-2: tag=0, counter=0 :: Way-1: tag=4367131181593, counter=3 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Miss!!
+Memory Access at address: 139748187874080, tag:4367130871065, setIndex:25
+Way-3: tag=0, counter=0 :: Way-2: tag=4367130871065, counter=3 :: Way-1: tag=4367131181593, counter=2 :: Way-0: tag=2965641769241, counter=1 :: 
+
+
+Memory Access at address: 139748187874096, tag:4367130871065, setIndex:25
+Way-3: tag=0, counter=0 :: Way-2: tag=4367130871065, counter=3 :: Way-1: tag=4367131181593, counter=2 :: Way-0: tag=2965641769241, counter=1 :: 
+
+
+Memory Access at address: 94900536615712, tag:2965641769241, setIndex:25
+Way-3: tag=0, counter=0 :: Way-2: tag=4367130871065, counter=2 :: Way-1: tag=4367131181593, counter=1 :: Way-0: tag=2965641769241, counter=3 :: 
+
+
+Memory Access at address: 94900536615712, tag:2965641769241, setIndex:25
+Way-3: tag=0, counter=0 :: Way-2: tag=4367130871065, counter=2 :: Way-1: tag=4367131181593, counter=1 :: Way-0: tag=2965641769241, counter=3 :: 
+
+
+Memory Access at address: 94900536615712, tag:2965641769241, setIndex:25
+Way-3: tag=0, counter=0 :: Way-2: tag=4367130871065, counter=2 :: Way-1: tag=4367131181593, counter=1 :: Way-0: tag=2965641769241, counter=3 :: 
+
+
+Memory Access at address: 94900536615712, tag:2965641769241, setIndex:25
+Way-3: tag=0, counter=0 :: Way-2: tag=4367130871065, counter=2 :: Way-1: tag=4367131181593, counter=1 :: Way-0: tag=2965641769241, counter=3 :: 
+
+
+Memory Access at address: 94900536615712, tag:2965641769241, setIndex:25
+Way-3: tag=0, counter=0 :: Way-2: tag=4367130871065, counter=2 :: Way-1: tag=4367131181593, counter=1 :: Way-0: tag=2965641769241, counter=3 :: 
+
+
+Memory Access at address: 94900536615712, tag:2965641769241, setIndex:25
+Way-3: tag=0, counter=0 :: Way-2: tag=4367130871065, counter=2 :: Way-1: tag=4367131181593, counter=1 :: Way-0: tag=2965641769241, counter=3 :: 
+
+
+Memory Access at address: 94900536615712, tag:2965641769241, setIndex:25
+Way-3: tag=0, counter=0 :: Way-2: tag=4367130871065, counter=2 :: Way-1: tag=4367131181593, counter=1 :: Way-0: tag=2965641769241, counter=3 :: 
+
+
+Memory Access at address: 94900536615712, tag:2965641769241, setIndex:25
+Way-3: tag=0, counter=0 :: Way-2: tag=4367130871065, counter=2 :: Way-1: tag=4367131181593, counter=1 :: Way-0: tag=2965641769241, counter=3 :: 
+
+
+Miss!!
+Memory Access at address: 139748189258532, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258540, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258548, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 94900536615712, tag:2965641769241, setIndex:25
+Way-3: tag=4367130914329, counter=2 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=3 :: 
+
+
+Memory Access at address: 94900536615712, tag:2965641769241, setIndex:25
+Way-3: tag=4367130914329, counter=2 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=3 :: 
+
+
+Memory Access at address: 139748189258532, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258540, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258548, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258532, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258540, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258548, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258532, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258540, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258548, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258532, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258540, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258548, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258532, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258540, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258548, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 94900536615712, tag:2965641769241, setIndex:25
+Way-3: tag=4367130914329, counter=2 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=3 :: 
+
+
+Memory Access at address: 94900536615712, tag:2965641769241, setIndex:25
+Way-3: tag=4367130914329, counter=2 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=3 :: 
+
+
+Memory Access at address: 139748189258536, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258548, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258534, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258544, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258536, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258540, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258552, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258548, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 94900536615712, tag:2965641769241, setIndex:25
+Way-3: tag=4367130914329, counter=2 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=3 :: 
+
+
+Memory Access at address: 94900536615712, tag:2965641769241, setIndex:25
+Way-3: tag=4367130914329, counter=2 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=3 :: 
+
+
+Memory Access at address: 139748189258532, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258540, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258548, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258532, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258540, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258548, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258532, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258540, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258548, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258532, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258540, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258548, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258532, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258540, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Memory Access at address: 139748189258548, tag:4367130914329, setIndex:25
+Way-3: tag=4367130914329, counter=3 :: Way-2: tag=4367130871065, counter=1 :: Way-1: tag=4367131181593, counter=0 :: Way-0: tag=2965641769241, counter=2 :: 
+
+
+Miss!!
+Memory Access at address: 139748191200032, tag:4367130975001, setIndex:25
+Way-3: tag=4367130914329, counter=2 :: Way-2: tag=4367130871065, counter=0 :: Way-1: tag=4367130975001, counter=3 :: Way-0: tag=2965641769241, counter=1 :: 
+
+
+Memory Access at address: 139748191200040, tag:4367130975001, setIndex:25
+Way-3: tag=4367130914329, counter=2 :: Way-2: tag=4367130871065, counter=0 :: Way-1: tag=4367130975001, counter=3 :: Way-0: tag=2965641769241, counter=1 :: 
+
+
+Memory Access at address: 139748191200048, tag:4367130975001, setIndex:25
+Way-3: tag=4367130914329, counter=2 :: Way-2: tag=4367130871065, counter=0 :: Way-1: tag=4367130975001, counter=3 :: Way-0: tag=2965641769241, counter=1 :: 
+
+
+Memory Access at address: 139748191200056, tag:4367130975001, setIndex:25
+Way-3: tag=4367130914329, counter=2 :: Way-2: tag=4367130871065, counter=0 :: Way-1: tag=4367130975001, counter=3 :: Way-0: tag=2965641769241, counter=1 :: 
+
+
+Miss!!
+Memory Access at address: 139748191208224, tag:4367130975257, setIndex:25
+Way-3: tag=4367130914329, counter=1 :: Way-2: tag=4367130975257, counter=3 :: Way-1: tag=4367130975001, counter=2 :: Way-0: tag=2965641769241, counter=0 :: 
+
+
+Memory Access at address: 139748191208232, tag:4367130975257, setIndex:25
+Way-3: tag=4367130914329, counter=1 :: Way-2: tag=4367130975257, counter=3 :: Way-1: tag=4367130975001, counter=2 :: Way-0: tag=2965641769241, counter=0 :: 
+
+
+Memory Access at address: 139748191208240, tag:4367130975257, setIndex:25
+Way-3: tag=4367130914329, counter=1 :: Way-2: tag=4367130975257, counter=3 :: Way-1: tag=4367130975001, counter=2 :: Way-0: tag=2965641769241, counter=0 :: 
+
+
+Memory Access at address: 139748191208248, tag:4367130975257, setIndex:25
+Way-3: tag=4367130914329, counter=1 :: Way-2: tag=4367130975257, counter=3 :: Way-1: tag=4367130975001, counter=2 :: Way-0: tag=2965641769241, counter=0 :: 
+
+
+Miss!!
+Memory Access at address: 139748191216432, tag:4367130975513, setIndex:25
+Way-3: tag=4367130914329, counter=0 :: Way-2: tag=4367130975257, counter=2 :: Way-1: tag=4367130975001, counter=1 :: Way-0: tag=4367130975513, counter=3 :: 
+
+
+Miss!!
+Memory Access at address: 139748192133920, tag:4367131004185, setIndex:25
+Way-3: tag=4367131004185, counter=3 :: Way-2: tag=4367130975257, counter=1 :: Way-1: tag=4367130975001, counter=0 :: Way-0: tag=4367130975513, counter=2 :: 
+
+
+Memory Access at address: 139748192133924, tag:4367131004185, setIndex:25
+Way-3: tag=4367131004185, counter=3 :: Way-2: tag=4367130975257, counter=1 :: Way-1: tag=4367130975001, counter=0 :: Way-0: tag=4367130975513, counter=2 :: 
+
+
+Memory Access at address: 139748192133928, tag:4367131004185, setIndex:25
+Way-3: tag=4367131004185, counter=3 :: Way-2: tag=4367130975257, counter=1 :: Way-1: tag=4367130975001, counter=0 :: Way-0: tag=4367130975513, counter=2 :: 
+
+
+Memory Access at address: 139748192133932, tag:4367131004185, setIndex:25
+Way-3: tag=4367131004185, counter=3 :: Way-2: tag=4367130975257, counter=1 :: Way-1: tag=4367130975001, counter=0 :: Way-0: tag=4367130975513, counter=2 :: 
+
+
+Memory Access at address: 139748192133936, tag:4367131004185, setIndex:25
+Way-3: tag=4367131004185, counter=3 :: Way-2: tag=4367130975257, counter=1 :: Way-1: tag=4367130975001, counter=0 :: Way-0: tag=4367130975513, counter=2 :: 
+
+
+Miss!!
+Memory Access at address: 139748187702056, tag:4367130865689, setIndex:25
+Way-3: tag=4367131004185, counter=2 :: Way-2: tag=4367130975257, counter=0 :: Way-1: tag=4367130865689, counter=3 :: Way-0: tag=4367130975513, counter=1 :: 
+
+
+Memory Access at address: 139748187702048, tag:4367130865689, setIndex:25
+Way-3: tag=4367131004185, counter=2 :: Way-2: tag=4367130975257, counter=0 :: Way-1: tag=4367130865689, counter=3 :: Way-0: tag=4367130975513, counter=1 :: 
+
+
+Memory Access at address: 139748187702072, tag:4367130865689, setIndex:25
+Way-3: tag=4367131004185, counter=2 :: Way-2: tag=4367130975257, counter=0 :: Way-1: tag=4367130865689, counter=3 :: Way-0: tag=4367130975513, counter=1 :: 
+
+
+Miss!!
+Memory Access at address: 139748189135676, tag:4367130910489, setIndex:25
+Way-3: tag=4367131004185, counter=1 :: Way-2: tag=4367130910489, counter=3 :: Way-1: tag=4367130865689, counter=2 :: Way-0: tag=4367130975513, counter=0 :: 
+
+
+Miss!!
+Memory Access at address: 139748194640672, tag:4367131082521, setIndex:25
+Way-3: tag=4367131004185, counter=0 :: Way-2: tag=4367130910489, counter=2 :: Way-1: tag=4367130865689, counter=1 :: Way-0: tag=4367131082521, counter=3 :: 
+
+
+Memory Access at address: 139748194640680, tag:4367131082521, setIndex:25
+Way-3: tag=4367131004185, counter=0 :: Way-2: tag=4367130910489, counter=2 :: Way-1: tag=4367130865689, counter=1 :: Way-0: tag=4367131082521, counter=3 :: 
+
+
+Memory Access at address: 139748194640688, tag:4367131082521, setIndex:25
+Way-3: tag=4367131004185, counter=0 :: Way-2: tag=4367130910489, counter=2 :: Way-1: tag=4367130865689, counter=1 :: Way-0: tag=4367131082521, counter=3 :: 
+
+
+Memory Access at address: 139748194640696, tag:4367131082521, setIndex:25
+Way-3: tag=4367131004185, counter=0 :: Way-2: tag=4367130910489, counter=2 :: Way-1: tag=4367130865689, counter=1 :: Way-0: tag=4367131082521, counter=3 :: 
+
+
+Miss!!
+Memory Access at address: 139748192617248, tag:4367131019289, setIndex:25
+Way-3: tag=4367131019289, counter=3 :: Way-2: tag=4367130910489, counter=1 :: Way-1: tag=4367130865689, counter=0 :: Way-0: tag=4367131082521, counter=2 :: 
+
+
+Memory Access at address: 139748192617256, tag:4367131019289, setIndex:25
+Way-3: tag=4367131019289, counter=3 :: Way-2: tag=4367130910489, counter=1 :: Way-1: tag=4367130865689, counter=0 :: Way-0: tag=4367131082521, counter=2 :: 
+
+
+Memory Access at address: 139748192617264, tag:4367131019289, setIndex:25
+Way-3: tag=4367131019289, counter=3 :: Way-2: tag=4367130910489, counter=1 :: Way-1: tag=4367130865689, counter=0 :: Way-0: tag=4367131082521, counter=2 :: 
+
+
+Memory Access at address: 139748192617272, tag:4367131019289, setIndex:25
+Way-3: tag=4367131019289, counter=3 :: Way-2: tag=4367130910489, counter=1 :: Way-1: tag=4367130865689, counter=0 :: Way-0: tag=4367131082521, counter=2 :: 
+
+
+Miss!!
+Memory Access at address: 139748194648872, tag:4367131082777, setIndex:25
+Way-3: tag=4367131019289, counter=2 :: Way-2: tag=4367130910489, counter=0 :: Way-1: tag=4367131082777, counter=3 :: Way-0: tag=4367131082521, counter=1 :: 
+
+
+Miss!!
+Memory Access at address: 139748192625440, tag:4367131019545, setIndex:25
+Way-3: tag=4367131019289, counter=1 :: Way-2: tag=4367131019545, counter=3 :: Way-1: tag=4367131082777, counter=2 :: Way-0: tag=4367131082521, counter=0 :: 
+
+
+Memory Access at address: 139748192625448, tag:4367131019545, setIndex:25
+Way-3: tag=4367131019289, counter=1 :: Way-2: tag=4367131019545, counter=3 :: Way-1: tag=4367131082777, counter=2 :: Way-0: tag=4367131082521, counter=0 :: 
+
+
+Memory Access at address: 139748192625456, tag:4367131019545, setIndex:25
+Way-3: tag=4367131019289, counter=1 :: Way-2: tag=4367131019545, counter=3 :: Way-1: tag=4367131082777, counter=2 :: Way-0: tag=4367131082521, counter=0 :: 
+
+
+Memory Access at address: 139748192625464, tag:4367131019545, setIndex:25
+Way-3: tag=4367131019289, counter=1 :: Way-2: tag=4367131019545, counter=3 :: Way-1: tag=4367131082777, counter=2 :: Way-0: tag=4367131082521, counter=0 :: 
+
+
+Miss!!
+Memory Access at address: 139748192633632, tag:4367131019801, setIndex:25
+Way-3: tag=4367131019289, counter=0 :: Way-2: tag=4367131019545, counter=2 :: Way-1: tag=4367131082777, counter=1 :: Way-0: tag=4367131019801, counter=3 :: 
+
+
+Memory Access at address: 139748192633640, tag:4367131019801, setIndex:25
+Way-3: tag=4367131019289, counter=0 :: Way-2: tag=4367131019545, counter=2 :: Way-1: tag=4367131082777, counter=1 :: Way-0: tag=4367131019801, counter=3 :: 
+
+
+Memory Access at address: 139748192633648, tag:4367131019801, setIndex:25
+Way-3: tag=4367131019289, counter=0 :: Way-2: tag=4367131019545, counter=2 :: Way-1: tag=4367131082777, counter=1 :: Way-0: tag=4367131019801, counter=3 :: 
+
+
+Memory Access at address: 139748192633656, tag:4367131019801, setIndex:25
+Way-3: tag=4367131019289, counter=0 :: Way-2: tag=4367131019545, counter=2 :: Way-1: tag=4367131082777, counter=1 :: Way-0: tag=4367131019801, counter=3 :: 
+
+
+Miss!!
+Memory Access at address: 139748192641824, tag:4367131020057, setIndex:25
+Way-3: tag=4367131020057, counter=3 :: Way-2: tag=4367131019545, counter=1 :: Way-1: tag=4367131082777, counter=0 :: Way-0: tag=4367131019801, counter=2 :: 
+
+
+Memory Access at address: 139748192641840, tag:4367131020057, setIndex:25
+Way-3: tag=4367131020057, counter=3 :: Way-2: tag=4367131019545, counter=1 :: Way-1: tag=4367131082777, counter=0 :: Way-0: tag=4367131019801, counter=2 :: 
+
+
+Memory Access at address: 139748192641832, tag:4367131020057, setIndex:25
+Way-3: tag=4367131020057, counter=3 :: Way-2: tag=4367131019545, counter=1 :: Way-1: tag=4367131082777, counter=0 :: Way-0: tag=4367131019801, counter=2 :: 
+
+
+Memory Access at address: 139748192641848, tag:4367131020057, setIndex:25
+Way-3: tag=4367131020057, counter=3 :: Way-2: tag=4367131019545, counter=1 :: Way-1: tag=4367131082777, counter=0 :: Way-0: tag=4367131019801, counter=2 :: 
+
+
+Memory Access at address: 139748192641840, tag:4367131020057, setIndex:25
+Way-3: tag=4367131020057, counter=3 :: Way-2: tag=4367131019545, counter=1 :: Way-1: tag=4367131082777, counter=0 :: Way-0: tag=4367131019801, counter=2 :: 
+
+
+Miss!!
+Memory Access at address: 139748192109364, tag:4367131003417, setIndex:25
+Way-3: tag=4367131020057, counter=2 :: Way-2: tag=4367131019545, counter=0 :: Way-1: tag=4367131003417, counter=3 :: Way-0: tag=4367131019801, counter=1 :: 
+
+
+Miss!!
+Memory Access at address: 139748192264996, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=1 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=2 :: Way-0: tag=4367131019801, counter=0 :: 
+
+
+Memory Access at address: 139748192264997, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=1 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=2 :: Way-0: tag=4367131019801, counter=0 :: 
+
+
+Memory Access at address: 139748192264992, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=1 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=2 :: Way-0: tag=4367131019801, counter=0 :: 
+
+
+Miss!!
+Memory Access at address: 139748192133940, tag:4367131004185, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=2 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=3 :: 
+
+
+Memory Access at address: 139748192264996, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192264998, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192265000, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192264997, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192264996, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192264997, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192264998, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192264996, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192265000, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192264996, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192264997, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192264998, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192264996, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192265000, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192264996, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192264997, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192264998, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192264996, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192265000, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192264996, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192264997, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192264998, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192264996, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192265000, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192264996, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192264997, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192264998, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192264996, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Memory Access at address: 139748192265000, tag:4367131008281, setIndex:25
+Way-3: tag=4367131020057, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Miss!!
+Memory Access at address: 139748194648864, tag:4367131082777, setIndex:25
+Way-3: tag=4367131082777, counter=3 :: Way-2: tag=4367131008281, counter=2 :: Way-1: tag=4367131003417, counter=0 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Miss!!
+Memory Access at address: 139748192650024, tag:4367131020313, setIndex:25
+Way-3: tag=4367131082777, counter=2 :: Way-2: tag=4367131008281, counter=1 :: Way-1: tag=4367131020313, counter=3 :: Way-0: tag=4367131004185, counter=0 :: 
+
+
+Memory Access at address: 139748192650016, tag:4367131020313, setIndex:25
+Way-3: tag=4367131082777, counter=2 :: Way-2: tag=4367131008281, counter=1 :: Way-1: tag=4367131020313, counter=3 :: Way-0: tag=4367131004185, counter=0 :: 
+
+
+Memory Access at address: 139748192650032, tag:4367131020313, setIndex:25
+Way-3: tag=4367131082777, counter=2 :: Way-2: tag=4367131008281, counter=1 :: Way-1: tag=4367131020313, counter=3 :: Way-0: tag=4367131004185, counter=0 :: 
+
+
+Memory Access at address: 139748192650024, tag:4367131020313, setIndex:25
+Way-3: tag=4367131082777, counter=2 :: Way-2: tag=4367131008281, counter=1 :: Way-1: tag=4367131020313, counter=3 :: Way-0: tag=4367131004185, counter=0 :: 
+
+
+Memory Access at address: 139748192650040, tag:4367131020313, setIndex:25
+Way-3: tag=4367131082777, counter=2 :: Way-2: tag=4367131008281, counter=1 :: Way-1: tag=4367131020313, counter=3 :: Way-0: tag=4367131004185, counter=0 :: 
+
+
+Memory Access at address: 139748194648888, tag:4367131082777, setIndex:25
+Way-3: tag=4367131082777, counter=3 :: Way-2: tag=4367131008281, counter=1 :: Way-1: tag=4367131020313, counter=2 :: Way-0: tag=4367131004185, counter=0 :: 
+
+
+Memory Access at address: 139748192133940, tag:4367131004185, setIndex:25
+Way-3: tag=4367131082777, counter=2 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131020313, counter=1 :: Way-0: tag=4367131004185, counter=3 :: 
+
+
+Memory Access at address: 139748192133944, tag:4367131004185, setIndex:25
+Way-3: tag=4367131082777, counter=2 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131020313, counter=1 :: Way-0: tag=4367131004185, counter=3 :: 
+
+
+Memory Access at address: 139748192133948, tag:4367131004185, setIndex:25
+Way-3: tag=4367131082777, counter=2 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131020313, counter=1 :: Way-0: tag=4367131004185, counter=3 :: 
+
+
+Memory Access at address: 139748192133920, tag:4367131004185, setIndex:25
+Way-3: tag=4367131082777, counter=2 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131020313, counter=1 :: Way-0: tag=4367131004185, counter=3 :: 
+
+
+Memory Access at address: 139748192133924, tag:4367131004185, setIndex:25
+Way-3: tag=4367131082777, counter=2 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131020313, counter=1 :: Way-0: tag=4367131004185, counter=3 :: 
+
+
+Memory Access at address: 139748192133928, tag:4367131004185, setIndex:25
+Way-3: tag=4367131082777, counter=2 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131020313, counter=1 :: Way-0: tag=4367131004185, counter=3 :: 
+
+
+Memory Access at address: 139748192133932, tag:4367131004185, setIndex:25
+Way-3: tag=4367131082777, counter=2 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131020313, counter=1 :: Way-0: tag=4367131004185, counter=3 :: 
+
+
+Miss!!
+Memory Access at address: 139748192109368, tag:4367131003417, setIndex:25
+Way-3: tag=4367131082777, counter=1 :: Way-2: tag=4367131003417, counter=3 :: Way-1: tag=4367131020313, counter=0 :: Way-0: tag=4367131004185, counter=2 :: 
+
+
+Miss!!
+Memory Access at address: 139748192305952, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305953, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305954, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305955, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305956, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305957, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305958, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305959, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305960, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305961, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305962, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305963, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305964, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305965, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305966, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305967, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305968, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305969, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305970, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305971, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305972, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305973, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305974, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305975, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305976, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305977, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305978, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305979, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305980, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305981, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305982, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192305983, tag:4367131009561, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=3 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Memory Access at address: 139748192109348, tag:4367131003417, setIndex:25
+Way-3: tag=4367131082777, counter=0 :: Way-2: tag=4367131003417, counter=3 :: Way-1: tag=4367131009561, counter=2 :: Way-0: tag=4367131004185, counter=1 :: 
+
+
+Miss!!
+Memory Access at address: 139748192314162, tag:4367131009817, setIndex:25
+Way-3: tag=4367131009817, counter=3 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=1 :: Way-0: tag=4367131004185, counter=0 :: 
+
+
+Memory Access at address: 139748192314163, tag:4367131009817, setIndex:25
+Way-3: tag=4367131009817, counter=3 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=1 :: Way-0: tag=4367131004185, counter=0 :: 
+
+
+Memory Access at address: 139748192314164, tag:4367131009817, setIndex:25
+Way-3: tag=4367131009817, counter=3 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=1 :: Way-0: tag=4367131004185, counter=0 :: 
+
+
+Memory Access at address: 139748192314165, tag:4367131009817, setIndex:25
+Way-3: tag=4367131009817, counter=3 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=1 :: Way-0: tag=4367131004185, counter=0 :: 
+
+
+Memory Access at address: 139748192314166, tag:4367131009817, setIndex:25
+Way-3: tag=4367131009817, counter=3 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=1 :: Way-0: tag=4367131004185, counter=0 :: 
+
+
+Memory Access at address: 139748192314167, tag:4367131009817, setIndex:25
+Way-3: tag=4367131009817, counter=3 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=1 :: Way-0: tag=4367131004185, counter=0 :: 
+
+
+Memory Access at address: 139748192314168, tag:4367131009817, setIndex:25
+Way-3: tag=4367131009817, counter=3 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=1 :: Way-0: tag=4367131004185, counter=0 :: 
+
+
+Memory Access at address: 139748192314169, tag:4367131009817, setIndex:25
+Way-3: tag=4367131009817, counter=3 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=1 :: Way-0: tag=4367131004185, counter=0 :: 
+
+
+Memory Access at address: 139748192314170, tag:4367131009817, setIndex:25
+Way-3: tag=4367131009817, counter=3 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=1 :: Way-0: tag=4367131004185, counter=0 :: 
+
+
+Memory Access at address: 139748192314171, tag:4367131009817, setIndex:25
+Way-3: tag=4367131009817, counter=3 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=1 :: Way-0: tag=4367131004185, counter=0 :: 
+
+
+Memory Access at address: 139748192314172, tag:4367131009817, setIndex:25
+Way-3: tag=4367131009817, counter=3 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=1 :: Way-0: tag=4367131004185, counter=0 :: 
+
+
+Memory Access at address: 139748192314173, tag:4367131009817, setIndex:25
+Way-3: tag=4367131009817, counter=3 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=1 :: Way-0: tag=4367131004185, counter=0 :: 
+
+
+Memory Access at address: 139748192314174, tag:4367131009817, setIndex:25
+Way-3: tag=4367131009817, counter=3 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=1 :: Way-0: tag=4367131004185, counter=0 :: 
+
+
+Memory Access at address: 139748192314175, tag:4367131009817, setIndex:25
+Way-3: tag=4367131009817, counter=3 :: Way-2: tag=4367131003417, counter=2 :: Way-1: tag=4367131009561, counter=1 :: Way-0: tag=4367131004185, counter=0 :: 
+
+
+Miss!!
+Memory Access at address: 139748192191292, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191293, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191288, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191292, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191294, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191293, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191292, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191293, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191294, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191292, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191292, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191293, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191294, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191292, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191292, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191293, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191294, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191292, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191292, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191293, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191294, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191292, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191292, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191293, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191294, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191292, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191292, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191293, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191294, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Memory Access at address: 139748192191292, tag:4367131005977, setIndex:25
+Way-3: tag=4367131009817, counter=2 :: Way-2: tag=4367131003417, counter=1 :: Way-1: tag=4367131009561, counter=0 :: Way-0: tag=4367131005977, counter=3 :: 
+
+
+Miss!!
+Memory Access at address: 139748194681656, tag:4367131083801, setIndex:25
+Way-3: tag=4367131009817, counter=1 :: Way-2: tag=4367131003417, counter=0 :: Way-1: tag=4367131083801, counter=3 :: Way-0: tag=4367131005977, counter=2 :: 
+
+
+Miss!!
+Memory Access at address: 139748192658208, tag:4367131020569, setIndex:25
+Way-3: tag=4367131009817, counter=0 :: Way-2: tag=4367131020569, counter=3 :: Way-1: tag=4367131083801, counter=2 :: Way-0: tag=4367131005977, counter=1 :: 
+
+
+Memory Access at address: 139748192658216, tag:4367131020569, setIndex:25
+Way-3: tag=4367131009817, counter=0 :: Way-2: tag=4367131020569, counter=3 :: Way-1: tag=4367131083801, counter=2 :: Way-0: tag=4367131005977, counter=1 :: 
+
+
+Memory Access at address: 139748192658208, tag:4367131020569, setIndex:25
+Way-3: tag=4367131009817, counter=0 :: Way-2: tag=4367131020569, counter=3 :: Way-1: tag=4367131083801, counter=2 :: Way-0: tag=4367131005977, counter=1 :: 
+
+
+Memory Access at address: 139748192658232, tag:4367131020569, setIndex:25
+Way-3: tag=4367131009817, counter=0 :: Way-2: tag=4367131020569, counter=3 :: Way-1: tag=4367131083801, counter=2 :: Way-0: tag=4367131005977, counter=1 :: 
+
+
+Memory Access at address: 139748192658224, tag:4367131020569, setIndex:25
+Way-3: tag=4367131009817, counter=0 :: Way-2: tag=4367131020569, counter=3 :: Way-1: tag=4367131083801, counter=2 :: Way-0: tag=4367131005977, counter=1 :: 
+
+
+Memory Access at address: 139748192658232, tag:4367131020569, setIndex:25
+Way-3: tag=4367131009817, counter=0 :: Way-2: tag=4367131020569, counter=3 :: Way-1: tag=4367131083801, counter=2 :: Way-0: tag=4367131005977, counter=1 :: 
+
+
+Miss!!
+Memory Access at address: 139748194673456, tag:4367131083545, setIndex:25
+Way-3: tag=4367131083545, counter=3 :: Way-2: tag=4367131020569, counter=2 :: Way-1: tag=4367131083801, counter=1 :: Way-0: tag=4367131005977, counter=0 :: 
+
+
+Miss!!
+Memory Access at address: 139748192109352, tag:4367131003417, setIndex:25
+Way-3: tag=4367131083545, counter=2 :: Way-2: tag=4367131020569, counter=1 :: Way-1: tag=4367131083801, counter=0 :: Way-0: tag=4367131003417, counter=3 :: 
+
+
+Miss!!
+Memory Access at address: 139748192600880, tag:4367131018777, setIndex:25
+Way-3: tag=4367131083545, counter=1 :: Way-2: tag=4367131020569, counter=0 :: Way-1: tag=4367131018777, counter=3 :: Way-0: tag=4367131003417, counter=2 :: 
+
+
+Memory Access at address: 139748192600880, tag:4367131018777, setIndex:25
+Way-3: tag=4367131083545, counter=1 :: Way-2: tag=4367131020569, counter=0 :: Way-1: tag=4367131018777, counter=3 :: Way-0: tag=4367131003417, counter=2 :: 
+
+
+Miss!!
+Memory Access at address: 139748192322336, tag:4367131010073, setIndex:25
+Way-3: tag=4367131083545, counter=0 :: Way-2: tag=4367131010073, counter=3 :: Way-1: tag=4367131018777, counter=2 :: Way-0: tag=4367131003417, counter=1 :: 
+
+
+Memory Access at address: 139748192322337, tag:4367131010073, setIndex:25
+Way-3: tag=4367131083545, counter=0 :: Way-2: tag=4367131010073, counter=3 :: Way-1: tag=4367131018777, counter=2 :: Way-0: tag=4367131003417, counter=1 :: 
+
+
+Memory Access at address: 139748192322338, tag:4367131010073, setIndex:25
+Way-3: tag=4367131083545, counter=0 :: Way-2: tag=4367131010073, counter=3 :: Way-1: tag=4367131018777, counter=2 :: Way-0: tag=4367131003417, counter=1 :: 
+
+
+Memory Access at address: 139748192322339, tag:4367131010073, setIndex:25
+Way-3: tag=4367131083545, counter=0 :: Way-2: tag=4367131010073, counter=3 :: Way-1: tag=4367131018777, counter=2 :: Way-0: tag=4367131003417, counter=1 :: 
+
+
+Memory Access at address: 139748192322340, tag:4367131010073, setIndex:25
+Way-3: tag=4367131083545, counter=0 :: Way-2: tag=4367131010073, counter=3 :: Way-1: tag=4367131018777, counter=2 :: Way-0: tag=4367131003417, counter=1 :: 
+
+
+Memory Access at address: 139748192322341, tag:4367131010073, setIndex:25
+Way-3: tag=4367131083545, counter=0 :: Way-2: tag=4367131010073, counter=3 :: Way-1: tag=4367131018777, counter=2 :: Way-0: tag=4367131003417, counter=1 :: 
+
+
+Memory Access at address: 139748192322342, tag:4367131010073, setIndex:25
+Way-3: tag=4367131083545, counter=0 :: Way-2: tag=4367131010073, counter=3 :: Way-1: tag=4367131018777, counter=2 :: Way-0: tag=4367131003417, counter=1 :: 
+
+
+Memory Access at address: 139748192322343, tag:4367131010073, setIndex:25
+Way-3: tag=4367131083545, counter=0 :: Way-2: tag=4367131010073, counter=3 :: Way-1: tag=4367131018777, counter=2 :: Way-0: tag=4367131003417, counter=1 :: 
+
+
+Memory Access at address: 139748192322344, tag:4367131010073, setIndex:25
+Way-3: tag=4367131083545, counter=0 :: Way-2: tag=4367131010073, counter=3 :: Way-1: tag=4367131018777, counter=2 :: Way-0: tag=4367131003417, counter=1 :: 
+
+
+Memory Access at address: 139748192322345, tag:4367131010073, setIndex:25
+Way-3: tag=4367131083545, counter=0 :: Way-2: tag=4367131010073, counter=3 :: Way-1: tag=4367131018777, counter=2 :: Way-0: tag=4367131003417, counter=1 :: 
+
+
+Memory Access at address: 139748192322346, tag:4367131010073, setIndex:25
+Way-3: tag=4367131083545, counter=0 :: Way-2: tag=4367131010073, counter=3 :: Way-1: tag=4367131018777, counter=2 :: Way-0: tag=4367131003417, counter=1 :: 
+
+
+Memory Access at address: 139748192600882, tag:4367131018777, setIndex:25
+Way-3: tag=4367131083545, counter=0 :: Way-2: tag=4367131010073, counter=2 :: Way-1: tag=4367131018777, counter=3 :: Way-0: tag=4367131003417, counter=1 :: 
+
+
+Memory Access at address: 139748192600882, tag:4367131018777, setIndex:25
+Way-3: tag=4367131083545, counter=0 :: Way-2: tag=4367131010073, counter=2 :: Way-1: tag=4367131018777, counter=3 :: Way-0: tag=4367131003417, counter=1 :: 
+
+
+Miss!!
+Memory Access at address: 139748192117560, tag:4367131003673, setIndex:25
+Way-3: tag=4367131003673, counter=3 :: Way-2: tag=4367131010073, counter=1 :: Way-1: tag=4367131018777, counter=2 :: Way-0: tag=4367131003417, counter=0 :: 
+
+
+Memory Access at address: 139748192117564, tag:4367131003673, setIndex:25
+Way-3: tag=4367131003673, counter=3 :: Way-2: tag=4367131010073, counter=1 :: Way-1: tag=4367131018777, counter=2 :: Way-0: tag=4367131003417, counter=0 :: 
+
+
+Memory Access at address: 139748192600884, tag:4367131018777, setIndex:25
+Way-3: tag=4367131003673, counter=2 :: Way-2: tag=4367131010073, counter=1 :: Way-1: tag=4367131018777, counter=3 :: Way-0: tag=4367131003417, counter=0 :: 
+
+
+Memory Access at address: 139748192600884, tag:4367131018777, setIndex:25
+Way-3: tag=4367131003673, counter=2 :: Way-2: tag=4367131010073, counter=1 :: Way-1: tag=4367131018777, counter=3 :: Way-0: tag=4367131003417, counter=0 :: 
+
+
+Memory Access at address: 139748192600886, tag:4367131018777, setIndex:25
+Way-3: tag=4367131003673, counter=2 :: Way-2: tag=4367131010073, counter=1 :: Way-1: tag=4367131018777, counter=3 :: Way-0: tag=4367131003417, counter=0 :: 
+
+
+Memory Access at address: 139748192600886, tag:4367131018777, setIndex:25
+Way-3: tag=4367131003673, counter=2 :: Way-2: tag=4367131010073, counter=1 :: Way-1: tag=4367131018777, counter=3 :: Way-0: tag=4367131003417, counter=0 :: 
+
+
+Miss!!
+Memory Access at address: 139748192666400, tag:4367131020825, setIndex:25
+Way-3: tag=4367131003673, counter=1 :: Way-2: tag=4367131010073, counter=0 :: Way-1: tag=4367131018777, counter=2 :: Way-0: tag=4367131020825, counter=3 :: 
+
+
+Memory Access at address: 139748192666416, tag:4367131020825, setIndex:25
+Way-3: tag=4367131003673, counter=1 :: Way-2: tag=4367131010073, counter=0 :: Way-1: tag=4367131018777, counter=2 :: Way-0: tag=4367131020825, counter=3 :: 
+
+
+Memory Access at address: 139748192666408, tag:4367131020825, setIndex:25
+Way-3: tag=4367131003673, counter=1 :: Way-2: tag=4367131010073, counter=0 :: Way-1: tag=4367131018777, counter=2 :: Way-0: tag=4367131020825, counter=3 :: 
+
+
+Memory Access at address: 139748192666424, tag:4367131020825, setIndex:25
+Way-3: tag=4367131003673, counter=1 :: Way-2: tag=4367131010073, counter=0 :: Way-1: tag=4367131018777, counter=2 :: Way-0: tag=4367131020825, counter=3 :: 
+
+
+Memory Access at address: 139748192666416, tag:4367131020825, setIndex:25
+Way-3: tag=4367131003673, counter=1 :: Way-2: tag=4367131010073, counter=0 :: Way-1: tag=4367131018777, counter=2 :: Way-0: tag=4367131020825, counter=3 :: 
+
+
+Miss!!
+Memory Access at address: 139748192355104, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355105, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355106, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355107, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355108, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355109, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355110, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355111, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355112, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355113, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355114, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355115, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355116, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355117, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355118, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355119, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355120, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355121, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355122, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355123, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355124, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355125, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355126, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355127, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355128, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355129, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355130, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355131, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355132, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355133, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355134, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Memory Access at address: 139748192355135, tag:4367131011097, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131011097, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131020825, counter=2 :: 
+
+
+Miss!!
+Memory Access at address: 139748192109352, tag:4367131003417, setIndex:25
+Way-3: tag=4367131003417, counter=3 :: Way-2: tag=4367131011097, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131020825, counter=1 :: 
+
+
+Memory Access at address: 139748192109352, tag:4367131003417, setIndex:25
+Way-3: tag=4367131003417, counter=3 :: Way-2: tag=4367131011097, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131020825, counter=1 :: 
+
+
+Miss!!
+Memory Access at address: 139748192609072, tag:4367131019033, setIndex:25
+Way-3: tag=4367131003417, counter=2 :: Way-2: tag=4367131011097, counter=1 :: Way-1: tag=4367131019033, counter=3 :: Way-0: tag=4367131020825, counter=0 :: 
+
+
+Memory Access at address: 139748192609072, tag:4367131019033, setIndex:25
+Way-3: tag=4367131003417, counter=2 :: Way-2: tag=4367131011097, counter=1 :: Way-1: tag=4367131019033, counter=3 :: Way-0: tag=4367131020825, counter=0 :: 
+
+
+Memory Access at address: 139748192609072, tag:4367131019033, setIndex:25
+Way-3: tag=4367131003417, counter=2 :: Way-2: tag=4367131011097, counter=1 :: Way-1: tag=4367131019033, counter=3 :: Way-0: tag=4367131020825, counter=0 :: 
+
+
+Memory Access at address: 139748192609072, tag:4367131019033, setIndex:25
+Way-3: tag=4367131003417, counter=2 :: Way-2: tag=4367131011097, counter=1 :: Way-1: tag=4367131019033, counter=3 :: Way-0: tag=4367131020825, counter=0 :: 
+
+
+Miss!!
+Memory Access at address: 139748194657056, tag:4367131083033, setIndex:25
+Way-3: tag=4367131003417, counter=1 :: Way-2: tag=4367131011097, counter=0 :: Way-1: tag=4367131019033, counter=2 :: Way-0: tag=4367131083033, counter=3 :: 
+
+
+Memory Access at address: 139748194657064, tag:4367131083033, setIndex:25
+Way-3: tag=4367131003417, counter=1 :: Way-2: tag=4367131011097, counter=0 :: Way-1: tag=4367131019033, counter=2 :: Way-0: tag=4367131083033, counter=3 :: 
+
+
+Memory Access at address: 139748194657072, tag:4367131083033, setIndex:25
+Way-3: tag=4367131003417, counter=1 :: Way-2: tag=4367131011097, counter=0 :: Way-1: tag=4367131019033, counter=2 :: Way-0: tag=4367131083033, counter=3 :: 
+
+
+Memory Access at address: 139748194657080, tag:4367131083033, setIndex:25
+Way-3: tag=4367131003417, counter=1 :: Way-2: tag=4367131011097, counter=0 :: Way-1: tag=4367131019033, counter=2 :: Way-0: tag=4367131083033, counter=3 :: 
+
+
+Miss!!
+Memory Access at address: 139748186997544, tag:4367130843673, setIndex:25
+Way-3: tag=4367131003417, counter=0 :: Way-2: tag=4367130843673, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131083033, counter=2 :: 
+
+
+Miss!!
+Memory Access at address: 139748192117536, tag:4367131003673, setIndex:25
+Way-3: tag=4367131003673, counter=3 :: Way-2: tag=4367130843673, counter=2 :: Way-1: tag=4367131019033, counter=0 :: Way-0: tag=4367131083033, counter=1 :: 
+
+
+Miss!!
+Memory Access at address: 139748192109356, tag:4367131003417, setIndex:25
+Way-3: tag=4367131003673, counter=2 :: Way-2: tag=4367130843673, counter=1 :: Way-1: tag=4367131003417, counter=3 :: Way-0: tag=4367131083033, counter=0 :: 
+
+
+Miss!!
+Memory Access at address: 139748192674600, tag:4367131021081, setIndex:25
+Way-3: tag=4367131003673, counter=1 :: Way-2: tag=4367130843673, counter=0 :: Way-1: tag=4367131003417, counter=2 :: Way-0: tag=4367131021081, counter=3 :: 
+
+
+Memory Access at address: 139748192674592, tag:4367131021081, setIndex:25
+Way-3: tag=4367131003673, counter=1 :: Way-2: tag=4367130843673, counter=0 :: Way-1: tag=4367131003417, counter=2 :: Way-0: tag=4367131021081, counter=3 :: 
+
+
+Memory Access at address: 139748192674608, tag:4367131021081, setIndex:25
+Way-3: tag=4367131003673, counter=1 :: Way-2: tag=4367130843673, counter=0 :: Way-1: tag=4367131003417, counter=2 :: Way-0: tag=4367131021081, counter=3 :: 
+
+
+Memory Access at address: 139748192674600, tag:4367131021081, setIndex:25
+Way-3: tag=4367131003673, counter=1 :: Way-2: tag=4367130843673, counter=0 :: Way-1: tag=4367131003417, counter=2 :: Way-0: tag=4367131021081, counter=3 :: 
+
+
+Memory Access at address: 139748192674616, tag:4367131021081, setIndex:25
+Way-3: tag=4367131003673, counter=1 :: Way-2: tag=4367130843673, counter=0 :: Way-1: tag=4367131003417, counter=2 :: Way-0: tag=4367131021081, counter=3 :: 
+
+
+Miss!!
+Memory Access at address: 139748192265020, tag:4367131008281, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131021081, counter=2 :: 
+
+
+Memory Access at address: 139748192265021, tag:4367131008281, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131021081, counter=2 :: 
+
+
+Memory Access at address: 139748192265016, tag:4367131008281, setIndex:25
+Way-3: tag=4367131003673, counter=0 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=1 :: Way-0: tag=4367131021081, counter=2 :: 
+
+
+Miss!!
+Memory Access at address: 139748192133940, tag:4367131004185, setIndex:25
+Way-3: tag=4367131004185, counter=3 :: Way-2: tag=4367131008281, counter=2 :: Way-1: tag=4367131003417, counter=0 :: Way-0: tag=4367131021081, counter=1 :: 
+
+
+Memory Access at address: 139748192133944, tag:4367131004185, setIndex:25
+Way-3: tag=4367131004185, counter=3 :: Way-2: tag=4367131008281, counter=2 :: Way-1: tag=4367131003417, counter=0 :: Way-0: tag=4367131021081, counter=1 :: 
+
+
+Memory Access at address: 139748192265020, tag:4367131008281, setIndex:25
+Way-3: tag=4367131004185, counter=2 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=0 :: Way-0: tag=4367131021081, counter=1 :: 
+
+
+Memory Access at address: 139748192265022, tag:4367131008281, setIndex:25
+Way-3: tag=4367131004185, counter=2 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=0 :: Way-0: tag=4367131021081, counter=1 :: 
+
+
+Memory Access at address: 139748192265021, tag:4367131008281, setIndex:25
+Way-3: tag=4367131004185, counter=2 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=0 :: Way-0: tag=4367131021081, counter=1 :: 
+
+
+Memory Access at address: 139748192265020, tag:4367131008281, setIndex:25
+Way-3: tag=4367131004185, counter=2 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=0 :: Way-0: tag=4367131021081, counter=1 :: 
+
+
+Memory Access at address: 139748192265021, tag:4367131008281, setIndex:25
+Way-3: tag=4367131004185, counter=2 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=0 :: Way-0: tag=4367131021081, counter=1 :: 
+
+
+Memory Access at address: 139748192265022, tag:4367131008281, setIndex:25
+Way-3: tag=4367131004185, counter=2 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=0 :: Way-0: tag=4367131021081, counter=1 :: 
+
+
+Memory Access at address: 139748192265020, tag:4367131008281, setIndex:25
+Way-3: tag=4367131004185, counter=2 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=0 :: Way-0: tag=4367131021081, counter=1 :: 
+
+
+Memory Access at address: 139748192265020, tag:4367131008281, setIndex:25
+Way-3: tag=4367131004185, counter=2 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=0 :: Way-0: tag=4367131021081, counter=1 :: 
+
+
+Memory Access at address: 139748192265021, tag:4367131008281, setIndex:25
+Way-3: tag=4367131004185, counter=2 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=0 :: Way-0: tag=4367131021081, counter=1 :: 
+
+
+Memory Access at address: 139748192265022, tag:4367131008281, setIndex:25
+Way-3: tag=4367131004185, counter=2 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=0 :: Way-0: tag=4367131021081, counter=1 :: 
+
+
+Memory Access at address: 139748192265020, tag:4367131008281, setIndex:25
+Way-3: tag=4367131004185, counter=2 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=0 :: Way-0: tag=4367131021081, counter=1 :: 
+
+
+Memory Access at address: 139748192265020, tag:4367131008281, setIndex:25
+Way-3: tag=4367131004185, counter=2 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=0 :: Way-0: tag=4367131021081, counter=1 :: 
+
+
+Memory Access at address: 139748192265021, tag:4367131008281, setIndex:25
+Way-3: tag=4367131004185, counter=2 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=0 :: Way-0: tag=4367131021081, counter=1 :: 
+
+
+Memory Access at address: 139748192265022, tag:4367131008281, setIndex:25
+Way-3: tag=4367131004185, counter=2 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=0 :: Way-0: tag=4367131021081, counter=1 :: 
+
+
+Memory Access at address: 139748192265020, tag:4367131008281, setIndex:25
+Way-3: tag=4367131004185, counter=2 :: Way-2: tag=4367131008281, counter=3 :: Way-1: tag=4367131003417, counter=0 :: Way-0: tag=4367131021081, counter=1 :: 
+
+
+Miss!!
+Memory Access at address: 139748192600868, tag:4367131018777, setIndex:25
+Way-3: tag=4367131004185, counter=1 :: Way-2: tag=4367131008281, counter=2 :: Way-1: tag=4367131018777, counter=3 :: Way-0: tag=4367131021081, counter=0 :: 
+
+
+Memory Access at address: 139748192600868, tag:4367131018777, setIndex:25
+Way-3: tag=4367131004185, counter=1 :: Way-2: tag=4367131008281, counter=2 :: Way-1: tag=4367131018777, counter=3 :: Way-0: tag=4367131021081, counter=0 :: 
+
+
+Memory Access at address: 139748192600868, tag:4367131018777, setIndex:25
+Way-3: tag=4367131004185, counter=1 :: Way-2: tag=4367131008281, counter=2 :: Way-1: tag=4367131018777, counter=3 :: Way-0: tag=4367131021081, counter=0 :: 
+
+
+Memory Access at address: 139748192600868, tag:4367131018777, setIndex:25
+Way-3: tag=4367131004185, counter=1 :: Way-2: tag=4367131008281, counter=2 :: Way-1: tag=4367131018777, counter=3 :: Way-0: tag=4367131021081, counter=0 :: 
+
+
+Memory Access at address: 139748192600868, tag:4367131018777, setIndex:25
+Way-3: tag=4367131004185, counter=1 :: Way-2: tag=4367131008281, counter=2 :: Way-1: tag=4367131018777, counter=3 :: Way-0: tag=4367131021081, counter=0 :: 
+
+
+Miss!!
+Memory Access at address: 139748194681648, tag:4367131083801, setIndex:25
+Way-3: tag=4367131004185, counter=0 :: Way-2: tag=4367131008281, counter=1 :: Way-1: tag=4367131018777, counter=2 :: Way-0: tag=4367131083801, counter=3 :: 
+
+
+Miss!!
+Memory Access at address: 139748192379680, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379681, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379682, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379683, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379684, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379685, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379686, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379687, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379688, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379689, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379690, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379691, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379692, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379693, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379694, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379695, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379696, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379697, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379698, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379699, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379700, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379701, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379702, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379703, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379704, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379705, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379706, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379707, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379708, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379709, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379710, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192379711, tag:4367131011865, setIndex:25
+Way-3: tag=4367131011865, counter=3 :: Way-2: tag=4367131008281, counter=0 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Miss!!
+Memory Access at address: 139748192682784, tag:4367131021337, setIndex:25
+Way-3: tag=4367131011865, counter=2 :: Way-2: tag=4367131021337, counter=3 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131083801, counter=1 :: 
+
+
+Memory Access at address: 139748192682792, tag:4367131021337, setIndex:25
+Way-3: tag=4367131011865, counter=2 :: Way-2: tag=4367131021337, counter=3 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131083801, counter=1 :: 
+
+
+Memory Access at address: 139748192682784, tag:4367131021337, setIndex:25
+Way-3: tag=4367131011865, counter=2 :: Way-2: tag=4367131021337, counter=3 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131083801, counter=1 :: 
+
+
+Memory Access at address: 139748192682808, tag:4367131021337, setIndex:25
+Way-3: tag=4367131011865, counter=2 :: Way-2: tag=4367131021337, counter=3 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131083801, counter=1 :: 
+
+
+Memory Access at address: 139748192682800, tag:4367131021337, setIndex:25
+Way-3: tag=4367131011865, counter=2 :: Way-2: tag=4367131021337, counter=3 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131083801, counter=1 :: 
+
+
+Memory Access at address: 139748192682808, tag:4367131021337, setIndex:25
+Way-3: tag=4367131011865, counter=2 :: Way-2: tag=4367131021337, counter=3 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131083801, counter=1 :: 
+
+
+Miss!!
+Memory Access at address: 139748192387872, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387873, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387874, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387875, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387876, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387877, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387878, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387879, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387880, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387881, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387882, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387883, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387884, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387885, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387886, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387887, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387888, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387889, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387890, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387891, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387892, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387893, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387894, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387895, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387896, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387897, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387898, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387899, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387900, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387901, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387902, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192387903, tag:4367131012121, setIndex:25
+Way-3: tag=4367131011865, counter=1 :: Way-2: tag=4367131021337, counter=2 :: Way-1: tag=4367131012121, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Miss!!
+Memory Access at address: 139748192150304, tag:4367131004697, setIndex:25
+Way-3: tag=4367131011865, counter=0 :: Way-2: tag=4367131021337, counter=1 :: Way-1: tag=4367131012121, counter=2 :: Way-0: tag=4367131004697, counter=3 :: 
+
+
+Memory Access at address: 139748192150304, tag:4367131004697, setIndex:25
+Way-3: tag=4367131011865, counter=0 :: Way-2: tag=4367131021337, counter=1 :: Way-1: tag=4367131012121, counter=2 :: Way-0: tag=4367131004697, counter=3 :: 
+
+
+Miss!!
+Memory Access at address: 139748192690976, tag:4367131021593, setIndex:25
+Way-3: tag=4367131021593, counter=3 :: Way-2: tag=4367131021337, counter=0 :: Way-1: tag=4367131012121, counter=1 :: Way-0: tag=4367131004697, counter=2 :: 
+
+
+Memory Access at address: 139748192690992, tag:4367131021593, setIndex:25
+Way-3: tag=4367131021593, counter=3 :: Way-2: tag=4367131021337, counter=0 :: Way-1: tag=4367131012121, counter=1 :: Way-0: tag=4367131004697, counter=2 :: 
+
+
+Memory Access at address: 139748192690984, tag:4367131021593, setIndex:25
+Way-3: tag=4367131021593, counter=3 :: Way-2: tag=4367131021337, counter=0 :: Way-1: tag=4367131012121, counter=1 :: Way-0: tag=4367131004697, counter=2 :: 
+
+
+Memory Access at address: 139748192691000, tag:4367131021593, setIndex:25
+Way-3: tag=4367131021593, counter=3 :: Way-2: tag=4367131021337, counter=0 :: Way-1: tag=4367131012121, counter=1 :: Way-0: tag=4367131004697, counter=2 :: 
+
+
+Memory Access at address: 139748192690992, tag:4367131021593, setIndex:25
+Way-3: tag=4367131021593, counter=3 :: Way-2: tag=4367131021337, counter=0 :: Way-1: tag=4367131012121, counter=1 :: Way-0: tag=4367131004697, counter=2 :: 
+
+
+Miss!!
+Memory Access at address: 139748194665272, tag:4367131083289, setIndex:25
+Way-3: tag=4367131021593, counter=2 :: Way-2: tag=4367131083289, counter=3 :: Way-1: tag=4367131012121, counter=0 :: Way-0: tag=4367131004697, counter=1 :: 
+
+
+Memory Access at address: 139748194665248, tag:4367131083289, setIndex:25
+Way-3: tag=4367131021593, counter=2 :: Way-2: tag=4367131083289, counter=3 :: Way-1: tag=4367131012121, counter=0 :: Way-0: tag=4367131004697, counter=1 :: 
+
+
+Miss!!
+Memory Access at address: 139748192609084, tag:4367131019033, setIndex:25
+Way-3: tag=4367131021593, counter=1 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=3 :: Way-0: tag=4367131004697, counter=0 :: 
+
+
+Memory Access at address: 139748192609084, tag:4367131019033, setIndex:25
+Way-3: tag=4367131021593, counter=1 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=3 :: Way-0: tag=4367131004697, counter=0 :: 
+
+
+Memory Access at address: 139748194665256, tag:4367131083289, setIndex:25
+Way-3: tag=4367131021593, counter=1 :: Way-2: tag=4367131083289, counter=3 :: Way-1: tag=4367131019033, counter=2 :: Way-0: tag=4367131004697, counter=0 :: 
+
+
+Memory Access at address: 139748194665264, tag:4367131083289, setIndex:25
+Way-3: tag=4367131021593, counter=1 :: Way-2: tag=4367131083289, counter=3 :: Way-1: tag=4367131019033, counter=2 :: Way-0: tag=4367131004697, counter=0 :: 
+
+
+Miss!!
+Memory Access at address: 139748192445216, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445217, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445218, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445219, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445220, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445221, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445222, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445223, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445224, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445225, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445226, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445227, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445228, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445229, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445230, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445231, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445232, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445233, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445234, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445235, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445236, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445237, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445238, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445239, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445240, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445241, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445242, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445243, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445244, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445245, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445246, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192445247, tag:4367131013913, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=3 :: 
+
+
+Memory Access at address: 139748192609086, tag:4367131019033, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=1 :: Way-1: tag=4367131019033, counter=3 :: Way-0: tag=4367131013913, counter=2 :: 
+
+
+Memory Access at address: 139748192609086, tag:4367131019033, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=1 :: Way-1: tag=4367131019033, counter=3 :: Way-0: tag=4367131013913, counter=2 :: 
+
+
+Memory Access at address: 139748192609080, tag:4367131019033, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=1 :: Way-1: tag=4367131019033, counter=3 :: Way-0: tag=4367131013913, counter=2 :: 
+
+
+Memory Access at address: 139748192609080, tag:4367131019033, setIndex:25
+Way-3: tag=4367131021593, counter=0 :: Way-2: tag=4367131083289, counter=1 :: Way-1: tag=4367131019033, counter=3 :: Way-0: tag=4367131013913, counter=2 :: 
+
+
+Miss!!
+Memory Access at address: 139748192699176, tag:4367131021849, setIndex:25
+Way-3: tag=4367131021849, counter=3 :: Way-2: tag=4367131083289, counter=0 :: Way-1: tag=4367131019033, counter=2 :: Way-0: tag=4367131013913, counter=1 :: 
+
+
+Memory Access at address: 139748192699168, tag:4367131021849, setIndex:25
+Way-3: tag=4367131021849, counter=3 :: Way-2: tag=4367131083289, counter=0 :: Way-1: tag=4367131019033, counter=2 :: Way-0: tag=4367131013913, counter=1 :: 
+
+
+Memory Access at address: 139748192699184, tag:4367131021849, setIndex:25
+Way-3: tag=4367131021849, counter=3 :: Way-2: tag=4367131083289, counter=0 :: Way-1: tag=4367131019033, counter=2 :: Way-0: tag=4367131013913, counter=1 :: 
+
+
+Memory Access at address: 139748192699176, tag:4367131021849, setIndex:25
+Way-3: tag=4367131021849, counter=3 :: Way-2: tag=4367131083289, counter=0 :: Way-1: tag=4367131019033, counter=2 :: Way-0: tag=4367131013913, counter=1 :: 
+
+
+Memory Access at address: 139748192699192, tag:4367131021849, setIndex:25
+Way-3: tag=4367131021849, counter=3 :: Way-2: tag=4367131083289, counter=0 :: Way-1: tag=4367131019033, counter=2 :: Way-0: tag=4367131013913, counter=1 :: 
+
+
+Miss!!
+Memory Access at address: 139748192486176, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486177, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486178, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486179, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486180, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486181, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486182, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486183, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486184, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486185, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486186, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486187, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486188, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486189, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486190, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486191, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486192, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486193, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486194, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486195, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486196, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486197, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486198, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486199, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486200, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486201, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486202, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486203, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486204, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486205, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486206, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Memory Access at address: 139748192486207, tag:4367131015193, setIndex:25
+Way-3: tag=4367131021849, counter=2 :: Way-2: tag=4367131015193, counter=3 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131013913, counter=0 :: 
+
+
+Miss!!
+Memory Access at address: 139748192224052, tag:4367131007001, setIndex:25
+Way-3: tag=4367131021849, counter=1 :: Way-2: tag=4367131015193, counter=2 :: Way-1: tag=4367131019033, counter=0 :: Way-0: tag=4367131007001, counter=3 :: 
+
+
+Memory Access at address: 139748192224053, tag:4367131007001, setIndex:25
+Way-3: tag=4367131021849, counter=1 :: Way-2: tag=4367131015193, counter=2 :: Way-1: tag=4367131019033, counter=0 :: Way-0: tag=4367131007001, counter=3 :: 
+
+
+Memory Access at address: 139748192224048, tag:4367131007001, setIndex:25
+Way-3: tag=4367131021849, counter=1 :: Way-2: tag=4367131015193, counter=2 :: Way-1: tag=4367131019033, counter=0 :: Way-0: tag=4367131007001, counter=3 :: 
+
+
+Memory Access at address: 139748192224052, tag:4367131007001, setIndex:25
+Way-3: tag=4367131021849, counter=1 :: Way-2: tag=4367131015193, counter=2 :: Way-1: tag=4367131019033, counter=0 :: Way-0: tag=4367131007001, counter=3 :: 
+
+
+Memory Access at address: 139748192224054, tag:4367131007001, setIndex:25
+Way-3: tag=4367131021849, counter=1 :: Way-2: tag=4367131015193, counter=2 :: Way-1: tag=4367131019033, counter=0 :: Way-0: tag=4367131007001, counter=3 :: 
+
+
+Memory Access at address: 139748192224056, tag:4367131007001, setIndex:25
+Way-3: tag=4367131021849, counter=1 :: Way-2: tag=4367131015193, counter=2 :: Way-1: tag=4367131019033, counter=0 :: Way-0: tag=4367131007001, counter=3 :: 
+
+
+Memory Access at address: 139748192224053, tag:4367131007001, setIndex:25
+Way-3: tag=4367131021849, counter=1 :: Way-2: tag=4367131015193, counter=2 :: Way-1: tag=4367131019033, counter=0 :: Way-0: tag=4367131007001, counter=3 :: 
+
+
+Memory Access at address: 139748192224052, tag:4367131007001, setIndex:25
+Way-3: tag=4367131021849, counter=1 :: Way-2: tag=4367131015193, counter=2 :: Way-1: tag=4367131019033, counter=0 :: Way-0: tag=4367131007001, counter=3 :: 
+
+
+Memory Access at address: 139748192224053, tag:4367131007001, setIndex:25
+Way-3: tag=4367131021849, counter=1 :: Way-2: tag=4367131015193, counter=2 :: Way-1: tag=4367131019033, counter=0 :: Way-0: tag=4367131007001, counter=3 :: 
+
+
+Memory Access at address: 139748192224054, tag:4367131007001, setIndex:25
+Way-3: tag=4367131021849, counter=1 :: Way-2: tag=4367131015193, counter=2 :: Way-1: tag=4367131019033, counter=0 :: Way-0: tag=4367131007001, counter=3 :: 
+
+
+Memory Access at address: 139748192224052, tag:4367131007001, setIndex:25
+Way-3: tag=4367131021849, counter=1 :: Way-2: tag=4367131015193, counter=2 :: Way-1: tag=4367131019033, counter=0 :: Way-0: tag=4367131007001, counter=3 :: 
+
+
+Memory Access at address: 139748192224056, tag:4367131007001, setIndex:25
+Way-3: tag=4367131021849, counter=1 :: Way-2: tag=4367131015193, counter=2 :: Way-1: tag=4367131019033, counter=0 :: Way-0: tag=4367131007001, counter=3 :: 
+
+
+Miss!!
+Memory Access at address: 139748192600890, tag:4367131018777, setIndex:25
+Way-3: tag=4367131021849, counter=0 :: Way-2: tag=4367131015193, counter=1 :: Way-1: tag=4367131018777, counter=3 :: Way-0: tag=4367131007001, counter=2 :: 
+
+
+Memory Access at address: 139748192600890, tag:4367131018777, setIndex:25
+Way-3: tag=4367131021849, counter=0 :: Way-2: tag=4367131015193, counter=1 :: Way-1: tag=4367131018777, counter=3 :: Way-0: tag=4367131007001, counter=2 :: 
+
+
+Memory Access at address: 139748192600890, tag:4367131018777, setIndex:25
+Way-3: tag=4367131021849, counter=0 :: Way-2: tag=4367131015193, counter=1 :: Way-1: tag=4367131018777, counter=3 :: Way-0: tag=4367131007001, counter=2 :: 
+
+
+Miss!!
+Memory Access at address: 139748192469821, tag:4367131014681, setIndex:25
+Way-3: tag=4367131014681, counter=3 :: Way-2: tag=4367131015193, counter=0 :: Way-1: tag=4367131018777, counter=2 :: Way-0: tag=4367131007001, counter=1 :: 
+
+
+Memory Access at address: 139748192469822, tag:4367131014681, setIndex:25
+Way-3: tag=4367131014681, counter=3 :: Way-2: tag=4367131015193, counter=0 :: Way-1: tag=4367131018777, counter=2 :: Way-0: tag=4367131007001, counter=1 :: 
+
+
+Memory Access at address: 139748192469823, tag:4367131014681, setIndex:25
+Way-3: tag=4367131014681, counter=3 :: Way-2: tag=4367131015193, counter=0 :: Way-1: tag=4367131018777, counter=2 :: Way-0: tag=4367131007001, counter=1 :: 
+
+
+Miss!!
+Memory Access at address: 139748194673464, tag:4367131083545, setIndex:25
+Way-3: tag=4367131014681, counter=2 :: Way-2: tag=4367131083545, counter=3 :: Way-1: tag=4367131018777, counter=1 :: Way-0: tag=4367131007001, counter=0 :: 
+
+
+Miss!!
+Memory Access at address: 139748192510752, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510753, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510754, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510755, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510756, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510757, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510758, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510759, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510760, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510761, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510762, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510763, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510764, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510765, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510766, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510767, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510768, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510769, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510770, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510771, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510772, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510773, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510774, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510775, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510776, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510777, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510778, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510779, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510780, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510781, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510782, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Memory Access at address: 139748192510783, tag:4367131015961, setIndex:25
+Way-3: tag=4367131014681, counter=1 :: Way-2: tag=4367131083545, counter=2 :: Way-1: tag=4367131018777, counter=0 :: Way-0: tag=4367131015961, counter=3 :: 
+
+
+Miss!!
+Memory Access at address: 139748192215868, tag:4367131006745, setIndex:25
+Way-3: tag=4367131014681, counter=0 :: Way-2: tag=4367131083545, counter=1 :: Way-1: tag=4367131006745, counter=3 :: Way-0: tag=4367131015961, counter=2 :: 
+
+
+Memory Access at address: 139748192215869, tag:4367131006745, setIndex:25
+Way-3: tag=4367131014681, counter=0 :: Way-2: tag=4367131083545, counter=1 :: Way-1: tag=4367131006745, counter=3 :: Way-0: tag=4367131015961, counter=2 :: 
+
+
+Memory Access at address: 139748192215864, tag:4367131006745, setIndex:25
+Way-3: tag=4367131014681, counter=0 :: Way-2: tag=4367131083545, counter=1 :: Way-1: tag=4367131006745, counter=3 :: Way-0: tag=4367131015961, counter=2 :: 
+
+
+Miss!!
+Memory Access at address: 139748192125752, tag:4367131003929, setIndex:25
+Way-3: tag=4367131003929, counter=3 :: Way-2: tag=4367131083545, counter=0 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=1 :: 
+
+
+Memory Access at address: 139748192215868, tag:4367131006745, setIndex:25
+Way-3: tag=4367131003929, counter=2 :: Way-2: tag=4367131083545, counter=0 :: Way-1: tag=4367131006745, counter=3 :: Way-0: tag=4367131015961, counter=1 :: 
+
+
+Memory Access at address: 139748192215870, tag:4367131006745, setIndex:25
+Way-3: tag=4367131003929, counter=2 :: Way-2: tag=4367131083545, counter=0 :: Way-1: tag=4367131006745, counter=3 :: Way-0: tag=4367131015961, counter=1 :: 
+
+
+Memory Access at address: 139748192215869, tag:4367131006745, setIndex:25
+Way-3: tag=4367131003929, counter=2 :: Way-2: tag=4367131083545, counter=0 :: Way-1: tag=4367131006745, counter=3 :: Way-0: tag=4367131015961, counter=1 :: 
+
+
+Memory Access at address: 139748192215868, tag:4367131006745, setIndex:25
+Way-3: tag=4367131003929, counter=2 :: Way-2: tag=4367131083545, counter=0 :: Way-1: tag=4367131006745, counter=3 :: Way-0: tag=4367131015961, counter=1 :: 
+
+
+Memory Access at address: 139748192215869, tag:4367131006745, setIndex:25
+Way-3: tag=4367131003929, counter=2 :: Way-2: tag=4367131083545, counter=0 :: Way-1: tag=4367131006745, counter=3 :: Way-0: tag=4367131015961, counter=1 :: 
+
+
+Memory Access at address: 139748192215870, tag:4367131006745, setIndex:25
+Way-3: tag=4367131003929, counter=2 :: Way-2: tag=4367131083545, counter=0 :: Way-1: tag=4367131006745, counter=3 :: Way-0: tag=4367131015961, counter=1 :: 
+
+
+Memory Access at address: 139748192215868, tag:4367131006745, setIndex:25
+Way-3: tag=4367131003929, counter=2 :: Way-2: tag=4367131083545, counter=0 :: Way-1: tag=4367131006745, counter=3 :: Way-0: tag=4367131015961, counter=1 :: 
+
+
+Miss!!
+Memory Access at address: 139748192551712, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551713, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551714, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551715, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551716, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551717, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551718, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551719, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551720, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551721, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551722, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551723, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551724, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551725, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551726, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551727, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551728, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551729, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551730, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551731, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551732, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551733, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551734, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551735, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551736, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551737, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551738, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551739, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551740, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551741, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551742, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Memory Access at address: 139748192551743, tag:4367131017241, setIndex:25
+Way-3: tag=4367131003929, counter=1 :: Way-2: tag=4367131017241, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131015961, counter=0 :: 
+
+
+Miss!!
+Memory Access at address: 139748192117544, tag:4367131003673, setIndex:25
+Way-3: tag=4367131003929, counter=0 :: Way-2: tag=4367131017241, counter=2 :: Way-1: tag=4367131006745, counter=1 :: Way-0: tag=4367131003673, counter=3 :: 
+
+
+Miss!!
+Memory Access at address: 139748192707360, tag:4367131022105, setIndex:25
+Way-3: tag=4367131022105, counter=3 :: Way-2: tag=4367131017241, counter=1 :: Way-1: tag=4367131006745, counter=0 :: Way-0: tag=4367131003673, counter=2 :: 
+
+
+Memory Access at address: 139748192707368, tag:4367131022105, setIndex:25
+Way-3: tag=4367131022105, counter=3 :: Way-2: tag=4367131017241, counter=1 :: Way-1: tag=4367131006745, counter=0 :: Way-0: tag=4367131003673, counter=2 :: 
+
+
+Memory Access at address: 139748192707360, tag:4367131022105, setIndex:25
+Way-3: tag=4367131022105, counter=3 :: Way-2: tag=4367131017241, counter=1 :: Way-1: tag=4367131006745, counter=0 :: Way-0: tag=4367131003673, counter=2 :: 
+
+
+Memory Access at address: 139748192707384, tag:4367131022105, setIndex:25
+Way-3: tag=4367131022105, counter=3 :: Way-2: tag=4367131017241, counter=1 :: Way-1: tag=4367131006745, counter=0 :: Way-0: tag=4367131003673, counter=2 :: 
+
+
+Memory Access at address: 139748192707376, tag:4367131022105, setIndex:25
+Way-3: tag=4367131022105, counter=3 :: Way-2: tag=4367131017241, counter=1 :: Way-1: tag=4367131006745, counter=0 :: Way-0: tag=4367131003673, counter=2 :: 
+
+
+Memory Access at address: 139748192707384, tag:4367131022105, setIndex:25
+Way-3: tag=4367131022105, counter=3 :: Way-2: tag=4367131017241, counter=1 :: Way-1: tag=4367131006745, counter=0 :: Way-0: tag=4367131003673, counter=2 :: 
+
+
+Miss!!
+Memory Access at address: 139748192240420, tag:4367131007513, setIndex:25
+Way-3: tag=4367131022105, counter=2 :: Way-2: tag=4367131017241, counter=0 :: Way-1: tag=4367131007513, counter=3 :: Way-0: tag=4367131003673, counter=1 :: 
+
+
+Memory Access at address: 139748192240421, tag:4367131007513, setIndex:25
+Way-3: tag=4367131022105, counter=2 :: Way-2: tag=4367131017241, counter=0 :: Way-1: tag=4367131007513, counter=3 :: Way-0: tag=4367131003673, counter=1 :: 
+
+
+Memory Access at address: 139748192240416, tag:4367131007513, setIndex:25
+Way-3: tag=4367131022105, counter=2 :: Way-2: tag=4367131017241, counter=0 :: Way-1: tag=4367131007513, counter=3 :: Way-0: tag=4367131003673, counter=1 :: 
+
+
+Memory Access at address: 139748192240420, tag:4367131007513, setIndex:25
+Way-3: tag=4367131022105, counter=2 :: Way-2: tag=4367131017241, counter=0 :: Way-1: tag=4367131007513, counter=3 :: Way-0: tag=4367131003673, counter=1 :: 
+
+
+Memory Access at address: 139748192240422, tag:4367131007513, setIndex:25
+Way-3: tag=4367131022105, counter=2 :: Way-2: tag=4367131017241, counter=0 :: Way-1: tag=4367131007513, counter=3 :: Way-0: tag=4367131003673, counter=1 :: 
+
+
+Memory Access at address: 139748192240424, tag:4367131007513, setIndex:25
+Way-3: tag=4367131022105, counter=2 :: Way-2: tag=4367131017241, counter=0 :: Way-1: tag=4367131007513, counter=3 :: Way-0: tag=4367131003673, counter=1 :: 
+
+
+Memory Access at address: 139748192240421, tag:4367131007513, setIndex:25
+Way-3: tag=4367131022105, counter=2 :: Way-2: tag=4367131017241, counter=0 :: Way-1: tag=4367131007513, counter=3 :: Way-0: tag=4367131003673, counter=1 :: 
+
+
+Memory Access at address: 139748192240420, tag:4367131007513, setIndex:25
+Way-3: tag=4367131022105, counter=2 :: Way-2: tag=4367131017241, counter=0 :: Way-1: tag=4367131007513, counter=3 :: Way-0: tag=4367131003673, counter=1 :: 
+
+
+Memory Access at address: 139748192240421, tag:4367131007513, setIndex:25
+Way-3: tag=4367131022105, counter=2 :: Way-2: tag=4367131017241, counter=0 :: Way-1: tag=4367131007513, counter=3 :: Way-0: tag=4367131003673, counter=1 :: 
+
+
+Memory Access at address: 139748192240422, tag:4367131007513, setIndex:25
+Way-3: tag=4367131022105, counter=2 :: Way-2: tag=4367131017241, counter=0 :: Way-1: tag=4367131007513, counter=3 :: Way-0: tag=4367131003673, counter=1 :: 
+
+
+Memory Access at address: 139748192240420, tag:4367131007513, setIndex:25
+Way-3: tag=4367131022105, counter=2 :: Way-2: tag=4367131017241, counter=0 :: Way-1: tag=4367131007513, counter=3 :: Way-0: tag=4367131003673, counter=1 :: 
+
+
+Memory Access at address: 139748192240424, tag:4367131007513, setIndex:25
+Way-3: tag=4367131022105, counter=2 :: Way-2: tag=4367131017241, counter=0 :: Way-1: tag=4367131007513, counter=3 :: Way-0: tag=4367131003673, counter=1 :: 
+
+
+Memory Access at address: 139748192240444, tag:4367131007513, setIndex:25
+Way-3: tag=4367131022105, counter=2 :: Way-2: tag=4367131017241, counter=0 :: Way-1: tag=4367131007513, counter=3 :: Way-0: tag=4367131003673, counter=1 :: 
+
+
+Memory Access at address: 139748192240445, tag:4367131007513, setIndex:25
+Way-3: tag=4367131022105, counter=2 :: Way-2: tag=4367131017241, counter=0 :: Way-1: tag=4367131007513, counter=3 :: Way-0: tag=4367131003673, counter=1 :: 
+
+
+Memory Access at address: 139748192240440, tag:4367131007513, setIndex:25
+Way-3: tag=4367131022105, counter=2 :: Way-2: tag=4367131017241, counter=0 :: Way-1: tag=4367131007513, counter=3 :: Way-0: tag=4367131003673, counter=1 :: 
+
+
+Memory Access at address: 139748192240444, tag:4367131007513, setIndex:25
+Way-3: tag=4367131022105, counter=2 :: Way-2: tag=4367131017241, counter=0 :: Way-1: tag=4367131007513, counter=3 :: Way-0: tag=4367131003673, counter=1 :: 
+
+
+Memory Access at address: 139748192240446, tag:4367131007513, setIndex:25
+Way-3: tag=4367131022105, counter=2 :: Way-2: tag=4367131017241, counter=0 :: Way-1: tag=4367131007513, counter=3 :: Way-0: tag=4367131003673, counter=1 :: 
+
+
+Memory Access at address: 139748192240445, tag:4367131007513, setIndex:25
+Way-3: tag=4367131022105, counter=2 :: Way-2: tag=4367131017241, counter=0 :: Way-1: tag=4367131007513, counter=3 :: Way-0: tag=4367131003673, counter=1 :: 
+
+
+Memory Access at address: 139748192240444, tag:4367131007513, setIndex:25
+Way-3: tag=4367131022105, counter=2 :: Way-2: tag=4367131017241, counter=0 :: Way-1: tag=4367131007513, counter=3 :: Way-0: tag=4367131003673, counter=1 :: 
+
+
+Memory Access at address: 139748192240445, tag:4367131007513, setIndex:25
+Way-3: tag=4367131022105, counter=2 :: Way-2: tag=4367131017241, counter=0 :: Way-1: tag=4367131007513, counter=3 :: Way-0: tag=4367131003673, counter=1 :: 
+
+
+Memory Access at address: 139748192240446, tag:4367131007513, setIndex:25
+Way-3: tag=4367131022105, counter=2 :: Way-2: tag=4367131017241, counter=0 :: Way-1: tag=4367131007513, counter=3 :: Way-0: tag=4367131003673, counter=1 :: 
+
+
+Memory Access at address: 139748192240444, tag:4367131007513, setIndex:25
+Way-3: tag=4367131022105, counter=2 :: Way-2: tag=4367131017241, counter=0 :: Way-1: tag=4367131007513, counter=3 :: Way-0: tag=4367131003673, counter=1 :: 
+
+
+Miss!!
+Memory Access at address: 139748192314144, tag:4367131009817, setIndex:25
+Way-3: tag=4367131022105, counter=1 :: Way-2: tag=4367131009817, counter=3 :: Way-1: tag=4367131007513, counter=2 :: Way-0: tag=4367131003673, counter=0 :: 
+
+
+Memory Access at address: 139748192314145, tag:4367131009817, setIndex:25
+Way-3: tag=4367131022105, counter=1 :: Way-2: tag=4367131009817, counter=3 :: Way-1: tag=4367131007513, counter=2 :: Way-0: tag=4367131003673, counter=0 :: 
+
+
+Memory Access at address: 139748192314146, tag:4367131009817, setIndex:25
+Way-3: tag=4367131022105, counter=1 :: Way-2: tag=4367131009817, counter=3 :: Way-1: tag=4367131007513, counter=2 :: Way-0: tag=4367131003673, counter=0 :: 
+
+
+Memory Access at address: 139748192314147, tag:4367131009817, setIndex:25
+Way-3: tag=4367131022105, counter=1 :: Way-2: tag=4367131009817, counter=3 :: Way-1: tag=4367131007513, counter=2 :: Way-0: tag=4367131003673, counter=0 :: 
+
+
+Memory Access at address: 139748192314148, tag:4367131009817, setIndex:25
+Way-3: tag=4367131022105, counter=1 :: Way-2: tag=4367131009817, counter=3 :: Way-1: tag=4367131007513, counter=2 :: Way-0: tag=4367131003673, counter=0 :: 
+
+
+Memory Access at address: 139748192314149, tag:4367131009817, setIndex:25
+Way-3: tag=4367131022105, counter=1 :: Way-2: tag=4367131009817, counter=3 :: Way-1: tag=4367131007513, counter=2 :: Way-0: tag=4367131003673, counter=0 :: 
+
+
+Memory Access at address: 139748192314150, tag:4367131009817, setIndex:25
+Way-3: tag=4367131022105, counter=1 :: Way-2: tag=4367131009817, counter=3 :: Way-1: tag=4367131007513, counter=2 :: Way-0: tag=4367131003673, counter=0 :: 
+
+
+Memory Access at address: 139748192314151, tag:4367131009817, setIndex:25
+Way-3: tag=4367131022105, counter=1 :: Way-2: tag=4367131009817, counter=3 :: Way-1: tag=4367131007513, counter=2 :: Way-0: tag=4367131003673, counter=0 :: 
+
+
+Memory Access at address: 139748192314152, tag:4367131009817, setIndex:25
+Way-3: tag=4367131022105, counter=1 :: Way-2: tag=4367131009817, counter=3 :: Way-1: tag=4367131007513, counter=2 :: Way-0: tag=4367131003673, counter=0 :: 
+
+
+Memory Access at address: 139748192314153, tag:4367131009817, setIndex:25
+Way-3: tag=4367131022105, counter=1 :: Way-2: tag=4367131009817, counter=3 :: Way-1: tag=4367131007513, counter=2 :: Way-0: tag=4367131003673, counter=0 :: 
+
+
+Memory Access at address: 139748192314154, tag:4367131009817, setIndex:25
+Way-3: tag=4367131022105, counter=1 :: Way-2: tag=4367131009817, counter=3 :: Way-1: tag=4367131007513, counter=2 :: Way-0: tag=4367131003673, counter=0 :: 
+
+
+Memory Access at address: 139748192314155, tag:4367131009817, setIndex:25
+Way-3: tag=4367131022105, counter=1 :: Way-2: tag=4367131009817, counter=3 :: Way-1: tag=4367131007513, counter=2 :: Way-0: tag=4367131003673, counter=0 :: 
+
+
+Memory Access at address: 139748192314156, tag:4367131009817, setIndex:25
+Way-3: tag=4367131022105, counter=1 :: Way-2: tag=4367131009817, counter=3 :: Way-1: tag=4367131007513, counter=2 :: Way-0: tag=4367131003673, counter=0 :: 
+
+
+Memory Access at address: 139748192314157, tag:4367131009817, setIndex:25
+Way-3: tag=4367131022105, counter=1 :: Way-2: tag=4367131009817, counter=3 :: Way-1: tag=4367131007513, counter=2 :: Way-0: tag=4367131003673, counter=0 :: 
+
+
+Memory Access at address: 139748192314158, tag:4367131009817, setIndex:25
+Way-3: tag=4367131022105, counter=1 :: Way-2: tag=4367131009817, counter=3 :: Way-1: tag=4367131007513, counter=2 :: Way-0: tag=4367131003673, counter=0 :: 
+
+
+Memory Access at address: 139748192314159, tag:4367131009817, setIndex:25
+Way-3: tag=4367131022105, counter=1 :: Way-2: tag=4367131009817, counter=3 :: Way-1: tag=4367131007513, counter=2 :: Way-0: tag=4367131003673, counter=0 :: 
+
+
+Memory Access at address: 139748192314160, tag:4367131009817, setIndex:25
+Way-3: tag=4367131022105, counter=1 :: Way-2: tag=4367131009817, counter=3 :: Way-1: tag=4367131007513, counter=2 :: Way-0: tag=4367131003673, counter=0 :: 
+
+
+Memory Access at address: 139748192314161, tag:4367131009817, setIndex:25
+Way-3: tag=4367131022105, counter=1 :: Way-2: tag=4367131009817, counter=3 :: Way-1: tag=4367131007513, counter=2 :: Way-0: tag=4367131003673, counter=0 :: 
+
+
+Miss!!
+Memory Access at address: 139748194681632, tag:4367131083801, setIndex:25
+Way-3: tag=4367131022105, counter=0 :: Way-2: tag=4367131009817, counter=2 :: Way-1: tag=4367131007513, counter=1 :: Way-0: tag=4367131083801, counter=3 :: 
+
+
+Memory Access at address: 139748194681640, tag:4367131083801, setIndex:25
+Way-3: tag=4367131022105, counter=0 :: Way-2: tag=4367131009817, counter=2 :: Way-1: tag=4367131007513, counter=1 :: Way-0: tag=4367131083801, counter=3 :: 
+
+
+Miss!!
+Memory Access at address: 139748192109368, tag:4367131003417, setIndex:25
+Way-3: tag=4367131003417, counter=3 :: Way-2: tag=4367131009817, counter=1 :: Way-1: tag=4367131007513, counter=0 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Miss!!
+Memory Access at address: 139748192215844, tag:4367131006745, setIndex:25
+Way-3: tag=4367131003417, counter=2 :: Way-2: tag=4367131009817, counter=0 :: Way-1: tag=4367131006745, counter=3 :: Way-0: tag=4367131083801, counter=1 :: 
+
+
+Memory Access at address: 139748192215845, tag:4367131006745, setIndex:25
+Way-3: tag=4367131003417, counter=2 :: Way-2: tag=4367131009817, counter=0 :: Way-1: tag=4367131006745, counter=3 :: Way-0: tag=4367131083801, counter=1 :: 
+
+
+Memory Access at address: 139748192215840, tag:4367131006745, setIndex:25
+Way-3: tag=4367131003417, counter=2 :: Way-2: tag=4367131009817, counter=0 :: Way-1: tag=4367131006745, counter=3 :: Way-0: tag=4367131083801, counter=1 :: 
+
+
+Miss!!
+Memory Access at address: 139748192125740, tag:4367131003929, setIndex:25
+Way-3: tag=4367131003417, counter=1 :: Way-2: tag=4367131003929, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192125744, tag:4367131003929, setIndex:25
+Way-3: tag=4367131003417, counter=1 :: Way-2: tag=4367131003929, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192125748, tag:4367131003929, setIndex:25
+Way-3: tag=4367131003417, counter=1 :: Way-2: tag=4367131003929, counter=3 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192215844, tag:4367131006745, setIndex:25
+Way-3: tag=4367131003417, counter=1 :: Way-2: tag=4367131003929, counter=2 :: Way-1: tag=4367131006745, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192215846, tag:4367131006745, setIndex:25
+Way-3: tag=4367131003417, counter=1 :: Way-2: tag=4367131003929, counter=2 :: Way-1: tag=4367131006745, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192215848, tag:4367131006745, setIndex:25
+Way-3: tag=4367131003417, counter=1 :: Way-2: tag=4367131003929, counter=2 :: Way-1: tag=4367131006745, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192215845, tag:4367131006745, setIndex:25
+Way-3: tag=4367131003417, counter=1 :: Way-2: tag=4367131003929, counter=2 :: Way-1: tag=4367131006745, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192215844, tag:4367131006745, setIndex:25
+Way-3: tag=4367131003417, counter=1 :: Way-2: tag=4367131003929, counter=2 :: Way-1: tag=4367131006745, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192215845, tag:4367131006745, setIndex:25
+Way-3: tag=4367131003417, counter=1 :: Way-2: tag=4367131003929, counter=2 :: Way-1: tag=4367131006745, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192215846, tag:4367131006745, setIndex:25
+Way-3: tag=4367131003417, counter=1 :: Way-2: tag=4367131003929, counter=2 :: Way-1: tag=4367131006745, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192215844, tag:4367131006745, setIndex:25
+Way-3: tag=4367131003417, counter=1 :: Way-2: tag=4367131003929, counter=2 :: Way-1: tag=4367131006745, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Memory Access at address: 139748192215848, tag:4367131006745, setIndex:25
+Way-3: tag=4367131003417, counter=1 :: Way-2: tag=4367131003929, counter=2 :: Way-1: tag=4367131006745, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
+Miss!!
+Memory Access at address: 139748192600866, tag:4367131018777, setIndex:25
+Way-3: tag=4367131003417, counter=0 :: Way-2: tag=4367131003929, counter=1 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131018777, counter=3 :: 
+
+
+Memory Access at address: 139748192600866, tag:4367131018777, setIndex:25
+Way-3: tag=4367131003417, counter=0 :: Way-2: tag=4367131003929, counter=1 :: Way-1: tag=4367131006745, counter=2 :: Way-0: tag=4367131018777, counter=3 :: 
+
+
+Miss!!
+Memory Access at address: 139748192715568, tag:4367131022361, setIndex:25
+Way-3: tag=4367131022361, counter=3 :: Way-2: tag=4367131003929, counter=0 :: Way-1: tag=4367131006745, counter=1 :: Way-0: tag=4367131018777, counter=2 :: 
+
+
+Memory Access at address: 139748192715560, tag:4367131022361, setIndex:25
+Way-3: tag=4367131022361, counter=3 :: Way-2: tag=4367131003929, counter=0 :: Way-1: tag=4367131006745, counter=1 :: Way-0: tag=4367131018777, counter=2 :: 
+
+
+Miss!!
+Memory Access at address: 139748192723752, tag:4367131022617, setIndex:25
+Way-3: tag=4367131022361, counter=2 :: Way-2: tag=4367131022617, counter=3 :: Way-1: tag=4367131006745, counter=0 :: Way-0: tag=4367131018777, counter=1 :: 
+
+
+Memory Access at address: 139748192723744, tag:4367131022617, setIndex:25
+Way-3: tag=4367131022361, counter=2 :: Way-2: tag=4367131022617, counter=3 :: Way-1: tag=4367131006745, counter=0 :: Way-0: tag=4367131018777, counter=1 :: 
+
+
+Memory Access at address: 139748192723768, tag:4367131022617, setIndex:25
+Way-3: tag=4367131022361, counter=2 :: Way-2: tag=4367131022617, counter=3 :: Way-1: tag=4367131006745, counter=0 :: Way-0: tag=4367131018777, counter=1 :: 
+
+
+Miss!!
+Memory Access at address: 139748194689824, tag:4367131084057, setIndex:25
+Way-3: tag=4367131022361, counter=1 :: Way-2: tag=4367131022617, counter=2 :: Way-1: tag=4367131084057, counter=3 :: Way-0: tag=4367131018777, counter=0 :: 
+
+
+Memory Access at address: 139748194689832, tag:4367131084057, setIndex:25
+Way-3: tag=4367131022361, counter=1 :: Way-2: tag=4367131022617, counter=2 :: Way-1: tag=4367131084057, counter=3 :: Way-0: tag=4367131018777, counter=0 :: 
+
+
+Memory Access at address: 139748194689840, tag:4367131084057, setIndex:25
+Way-3: tag=4367131022361, counter=1 :: Way-2: tag=4367131022617, counter=2 :: Way-1: tag=4367131084057, counter=3 :: Way-0: tag=4367131018777, counter=0 :: 
+
+
+Memory Access at address: 139748194689848, tag:4367131084057, setIndex:25
+Way-3: tag=4367131022361, counter=1 :: Way-2: tag=4367131022617, counter=2 :: Way-1: tag=4367131084057, counter=3 :: Way-0: tag=4367131018777, counter=0 :: 
+
+
+Miss!!
+Memory Access at address: 139748192731936, tag:4367131022873, setIndex:25
+Way-3: tag=4367131022361, counter=0 :: Way-2: tag=4367131022617, counter=1 :: Way-1: tag=4367131084057, counter=2 :: Way-0: tag=4367131022873, counter=3 :: 
+
+
+Memory Access at address: 139748192731960, tag:4367131022873, setIndex:25
+Way-3: tag=4367131022361, counter=0 :: Way-2: tag=4367131022617, counter=1 :: Way-1: tag=4367131084057, counter=2 :: Way-0: tag=4367131022873, counter=3 :: 
+
+
+Memory Access at address: 139748192731952, tag:4367131022873, setIndex:25
+Way-3: tag=4367131022361, counter=0 :: Way-2: tag=4367131022617, counter=1 :: Way-1: tag=4367131084057, counter=2 :: Way-0: tag=4367131022873, counter=3 :: 
+
+
+Miss!!
+Memory Access at address: 139748192740144, tag:4367131023129, setIndex:25
+Way-3: tag=4367131023129, counter=3 :: Way-2: tag=4367131022617, counter=0 :: Way-1: tag=4367131084057, counter=1 :: Way-0: tag=4367131022873, counter=2 :: 
+
+
+Memory Access at address: 139748192740136, tag:4367131023129, setIndex:25
+Way-3: tag=4367131023129, counter=3 :: Way-2: tag=4367131022617, counter=0 :: Way-1: tag=4367131084057, counter=1 :: Way-0: tag=4367131022873, counter=2 :: 
+
+
+Miss!!
+Memory Access at address: 139748194108210, tag:4367131065881, setIndex:25
+Way-3: tag=4367131023129, counter=2 :: Way-2: tag=4367131065881, counter=3 :: Way-1: tag=4367131084057, counter=0 :: Way-0: tag=4367131022873, counter=1 :: 
+
+
+Miss!!
+Memory Access at address: 139748192609082, tag:4367131019033, setIndex:25
+Way-3: tag=4367131023129, counter=1 :: Way-2: tag=4367131065881, counter=2 :: Way-1: tag=4367131019033, counter=3 :: Way-0: tag=4367131022873, counter=0 :: 
+
+
+Memory Access at address: 139748192609082, tag:4367131019033, setIndex:25
+Way-3: tag=4367131023129, counter=1 :: Way-2: tag=4367131065881, counter=2 :: Way-1: tag=4367131019033, counter=3 :: Way-0: tag=4367131022873, counter=0 :: 
+
+
+Memory Access at address: 139748194108210, tag:4367131065881, setIndex:25
+Way-3: tag=4367131023129, counter=1 :: Way-2: tag=4367131065881, counter=3 :: Way-1: tag=4367131019033, counter=2 :: Way-0: tag=4367131022873, counter=0 :: 
+
+
+Memory Access at address: 139748194108211, tag:4367131065881, setIndex:25
+Way-3: tag=4367131023129, counter=1 :: Way-2: tag=4367131065881, counter=3 :: Way-1: tag=4367131019033, counter=2 :: Way-0: tag=4367131022873, counter=0 :: 
+
+
+Miss!!
+Memory Access at address: 139748192600872, tag:4367131018777, setIndex:25
+Way-3: tag=4367131023129, counter=0 :: Way-2: tag=4367131065881, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131018777, counter=3 :: 
+
+
+Memory Access at address: 139748192600872, tag:4367131018777, setIndex:25
+Way-3: tag=4367131023129, counter=0 :: Way-2: tag=4367131065881, counter=2 :: Way-1: tag=4367131019033, counter=1 :: Way-0: tag=4367131018777, counter=3 :: 
+
+
+Miss!!
+Memory Access at address: 139748194698016, tag:4367131084313, setIndex:25
+Way-3: tag=4367131084313, counter=3 :: Way-2: tag=4367131065881, counter=1 :: Way-1: tag=4367131019033, counter=0 :: Way-0: tag=4367131018777, counter=2 :: 
+
+
+Memory Access at address: 139748194698024, tag:4367131084313, setIndex:25
+Way-3: tag=4367131084313, counter=3 :: Way-2: tag=4367131065881, counter=1 :: Way-1: tag=4367131019033, counter=0 :: Way-0: tag=4367131018777, counter=2 :: 
+
+
+Memory Access at address: 139748194698016, tag:4367131084313, setIndex:25
+Way-3: tag=4367131084313, counter=3 :: Way-2: tag=4367131065881, counter=1 :: Way-1: tag=4367131019033, counter=0 :: Way-0: tag=4367131018777, counter=2 :: 
+
+
+Memory Access at address: 139748194698024, tag:4367131084313, setIndex:25
+Way-3: tag=4367131084313, counter=3 :: Way-2: tag=4367131065881, counter=1 :: Way-1: tag=4367131019033, counter=0 :: Way-0: tag=4367131018777, counter=2 :: 
+
+
+Memory Access at address: 139748194698032, tag:4367131084313, setIndex:25
+Way-3: tag=4367131084313, counter=3 :: Way-2: tag=4367131065881, counter=1 :: Way-1: tag=4367131019033, counter=0 :: Way-0: tag=4367131018777, counter=2 :: 
+
+
+Miss!!
+Memory Access at address: 139748194640672, tag:4367131082521, setIndex:25
+Way-3: tag=4367131084313, counter=2 :: Way-2: tag=4367131065881, counter=0 :: Way-1: tag=4367131082521, counter=3 :: Way-0: tag=4367131018777, counter=1 :: 
+
+
+Memory Access at address: 139748194640680, tag:4367131082521, setIndex:25
+Way-3: tag=4367131084313, counter=2 :: Way-2: tag=4367131065881, counter=0 :: Way-1: tag=4367131082521, counter=3 :: Way-0: tag=4367131018777, counter=1 :: 
+
+
+Memory Access at address: 139748194640688, tag:4367131082521, setIndex:25
+Way-3: tag=4367131084313, counter=2 :: Way-2: tag=4367131065881, counter=0 :: Way-1: tag=4367131082521, counter=3 :: Way-0: tag=4367131018777, counter=1 :: 
+
+
+Memory Access at address: 139748194640696, tag:4367131082521, setIndex:25
+Way-3: tag=4367131084313, counter=2 :: Way-2: tag=4367131065881, counter=0 :: Way-1: tag=4367131082521, counter=3 :: Way-0: tag=4367131018777, counter=1 :: 
+
+
+Miss!!
+Memory Access at address: 139748191216420, tag:4367130975513, setIndex:25
+Way-3: tag=4367131084313, counter=1 :: Way-2: tag=4367130975513, counter=3 :: Way-1: tag=4367131082521, counter=2 :: Way-0: tag=4367131018777, counter=0 :: 
+
+
+Memory Access at address: 139748191216424, tag:4367130975513, setIndex:25
+Way-3: tag=4367131084313, counter=1 :: Way-2: tag=4367130975513, counter=3 :: Way-1: tag=4367131082521, counter=2 :: Way-0: tag=4367131018777, counter=0 :: 
+
+
+Memory Access at address: 139748191216428, tag:4367130975513, setIndex:25
+Way-3: tag=4367131084313, counter=1 :: Way-2: tag=4367130975513, counter=3 :: Way-1: tag=4367131082521, counter=2 :: Way-0: tag=4367131018777, counter=0 :: 
+
+
+Memory Access at address: 139748191216428, tag:4367130975513, setIndex:25
+Way-3: tag=4367131084313, counter=1 :: Way-2: tag=4367130975513, counter=3 :: Way-1: tag=4367131082521, counter=2 :: Way-0: tag=4367131018777, counter=0 :: 
+
+
+Miss!!
+Memory Access at address: 139748194681632, tag:4367131083801, setIndex:25
+Way-3: tag=4367131084313, counter=0 :: Way-2: tag=4367130975513, counter=2 :: Way-1: tag=4367131082521, counter=1 :: Way-0: tag=4367131083801, counter=3 :: 
+
+
+Miss!!
+Memory Access at address: 139748192142117, tag:4367131004441, setIndex:25
+Way-3: tag=4367131004441, counter=3 :: Way-2: tag=4367130975513, counter=1 :: Way-1: tag=4367131082521, counter=0 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192142112, tag:4367131004441, setIndex:25
+Way-3: tag=4367131004441, counter=3 :: Way-2: tag=4367130975513, counter=1 :: Way-1: tag=4367131082521, counter=0 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748192142117, tag:4367131004441, setIndex:25
+Way-3: tag=4367131004441, counter=3 :: Way-2: tag=4367130975513, counter=1 :: Way-1: tag=4367131082521, counter=0 :: Way-0: tag=4367131083801, counter=2 :: 
+
+
+Memory Access at address: 139748191216428, tag:4367130975513, setIndex:25
+Way-3: tag=4367131004441, counter=2 :: Way-2: tag=4367130975513, counter=3 :: Way-1: tag=4367131082521, counter=0 :: Way-0: tag=4367131083801, counter=1 :: 
+
+
+Miss!!
+Memory Access at address: 139748197810976, tag:4367131181593, setIndex:25
+Way-3: tag=4367131004441, counter=1 :: Way-2: Hello World
+tag=4367130975513, counter=2 :: Way-1: tag=4367131181593, counter=3 :: Way-0: tag=4367131083801, counter=0 :: 
+
+
